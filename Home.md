@@ -12,9 +12,13 @@ KVM内に仮想ブリッジを作成してWindowsとSUSEを同じネットワー
 
 ## Ubuntuでの操作<br>
 ### 1.デバイスの確認
+以下の実行例では、enp0s25 というデバイスに有線接続 1という接続が存在していることが分かります。<br>
+
+
 ```
 nmcli device
 ```
+
 ```
 DEVICE  TYPE      STATE     CONNECTION
 enp0s25 ethernet  接続済み  有線接続 1
@@ -28,6 +32,7 @@ lo      loopback  管理無し  --
 ```
 nmcli connection show
 ```
+
 ```
 NAME        UUID                                  TYPE      DEVICE
 有線接続 1  07e33c91-dd42-3f00-aabe-6d510106fab7  ethernet  enp0s25 
