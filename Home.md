@@ -85,5 +85,12 @@ sudo nmcli connection down test ; sudo nmcli connection up test
 
 ![](https://github.com/koishi755/public_linux/blob/main/kvm_nic.png)
 
+<br>
+
 ## SUSEでの操作
+### 1.IPアドレスの設定
+Ubuntuで行った、
+1.デバイスの確認
+2.接続確認
+3.不要な接続を削除
 
