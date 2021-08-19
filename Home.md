@@ -23,16 +23,20 @@ lo      loopback  管理無し  --
 ### 接続確認<br>
 
 ```
-nmcli con  show
+nmcli connection show
 ```
 ```
 NAME        UUID                                  TYPE      DEVICE
 有線接続 1  07e33c91-dd42-3f00-aabe-6d510106fab7  ethernet  enp0s25 
 ```
 
-### 
+### 不要な接続を削除
+
 ```
-sudo nmcli con delete "有線接続 1"```
+sudo nmcli connection delete "有線接続 1"
+```
+
+### ブリッジ接続作成<br>
 
 
 
