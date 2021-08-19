@@ -17,9 +17,11 @@ DEVICE  TYPE      STATE     CONNECTION
 enp0s25 ethernet  接続済み  有線接続 1
 lo      loopback  管理無し  --
 ```
-
 <br>
+<br>
+
 ### 接続確認<br>
+
 ```
 nmcli con  show
 ```
