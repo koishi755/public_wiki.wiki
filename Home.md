@@ -7,8 +7,8 @@ KVM内に仮想ブリッジを作成してWindowsとSUSEを同じネットワー
 
 ![](https://github.com/koishi755/public_linux/blob/main/kvm.JPG)
 
-## Ubntuでの操作<br>
-### デバイスの確認
+## Ubuntuでの操作<br>
+### 1.デバイスの確認
 ```
 nmcli device
 ```
@@ -20,7 +20,7 @@ lo      loopback  管理無し  --
 <br>
 
 
-### 接続確認<br>
+### 2.接続確認<br>
 
 ```
 nmcli connection show
@@ -32,7 +32,7 @@ NAME        UUID                                  TYPE      DEVICE
 
 <br>
 
-### 不要な接続を削除
+### 3.不要な接続を削除
 
 ```
 sudo nmcli connection delete "有線接続 1"
@@ -40,7 +40,7 @@ sudo nmcli connection delete "有線接続 1"
 
 <br>
 
-### ブリッジ接続作成<br>
+### 4.ブリッジ接続作成<br>
 
 ```
 sudo nmcli connection add type bridge con-name test ifname br0
@@ -48,7 +48,7 @@ sudo nmcli connection add type bridge con-name test ifname br0
 
 <br>
 
-### ブリッジのSTPを無効化<br>
+### 5.ブリッジのSTPを無効化<br>
 
 ```
 sudo nmcli connection modify test bridge.stp no
@@ -56,14 +56,14 @@ sudo nmcli connection modify test bridge.stp no
 
 <br>
 
-### IPアドレスとゲートウェイの設定<br>
+### 6.IPアドレスとゲートウェイの設定<br>
 ```
 sudo nmcli connection modify test ipv4.method manual ipv4.addresses 192.168.10.40/24 ipv4.gateway 192.168.10.11. 
 ```
 
 <br>
 
-### 物理デバイスの追加
+### 7.物理デバイスの追加
 
 ```
 sudo nmcli connection add type bridge-slave con-name test_slave-enp0s25 ifname enp0s25 master br0
@@ -71,7 +71,7 @@ sudo nmcli connection add type bridge-slave con-name test_slave-enp0s25 ifname e
 
 <br>
 
-### 接続の有効化
+### 8.接続の有効化
 
 ```
 sudo nmcli connection down test ; sudo nmcli connection up test
@@ -84,3 +84,6 @@ sudo nmcli connection down test ; sudo nmcli connection up test
 
 
 ![](https://github.com/koishi755/public_linux/blob/main/kvm_nic.png)
+
+## SUSEでの操作
+
