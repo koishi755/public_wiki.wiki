@@ -69,3 +69,15 @@ sudo nmcli connection modify test ipv4.method manual ipv4.addresses 192.168.10.4
 sudo nmcli connection add type bridge-slave con-name test_slave-enp0s25 ifname enp0s25 master br0
 ```
 
+<br>
+
+### 接続の有効化
+
+```
+sudo nmcli connection down test ; sudo nmcli connection up test
+```
+
+<br>
+
+### 
+
