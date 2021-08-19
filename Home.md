@@ -119,3 +119,17 @@ sudo nmcli connection down test ; sudo nmcli connection up test
 ```
 
 <br>
+
+## Windowsでの操作
+### 1.IPアドレスの設定
+Ubuntu、SUSEと同じネットワークになるようにIPアドレスを設定します。<br>
+今回は192.168.10.30/24としています。<br>
+
+<br>
+
+### 2.接続確認
+pingで疎通確認してみましょう。
+
+```
+ping 192.168.10.50
+```
