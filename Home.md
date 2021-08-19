@@ -28,6 +28,8 @@ lo      loopback  管理無し  --
 
 
 ### 2.接続確認<br>
+こちらも同じような確認ですね。
+<br>
 
 ```
 nmcli connection show
@@ -41,17 +43,38 @@ NAME        UUID                                  TYPE      DEVICE
 <br>
 
 ### 3.不要な接続を削除
+漢字の接続名とか分かりにくいので削除しました。<br>
+
 
 ```
 sudo nmcli connection delete "有線接続 1"
 ```
 
 <br>
+以下のようにUUIDを指定しても削除できます。
+
+```
+sudo nmcli connection delete 07e33c91-dd42-3f00-aabe-6d510106fab7
+```
+
+<br>
 
 ### 4.ブリッジ接続作成<br>
+ブリッジ接続を作成します。<br>
+オプションとnmcli connection show　で表示される対応は以下の通りです。<br>
+con-name　→　NAME<br>
+ifname 　→　DEVICE<br>
+
 
 ```
 sudo nmcli connection add type bridge con-name test ifname br0
+```
+
+```
+NAME                UUID                                  TYPE      DEVICE
+aterm-2747a7-g      fbb692e7-2317-46b9-a71d-4d5e2861efcb  wifi      wlp2s0
+test                147f9196-3eb9-4ae4-ba60-1a1c08054170  bridge    br0
+test_slave-enp0s25  9266768f-00fd-4e9e-b82b-e9b0135fecac  ethernet  enp0s25
 ```
 
 <br>
