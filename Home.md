@@ -88,10 +88,15 @@ sudo nmcli connection down test ; sudo nmcli connection up test
 <br>
 
 ## SUSEでの操作
-### 1.IPアドレスの設定
+### 1.デバイスの確認など
 Ubuntuで行った、以下の作業を行う<br>
 1.デバイスの確認<br>
 2.接続確認<br>
 3.不要な接続を削除<br>
 <br>
+
 ### 2.IPアドレスの設定
+
+```
+sudo nmcli connection add type ethernet con-name test ifname eth0
+```
