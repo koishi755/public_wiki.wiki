@@ -79,7 +79,7 @@ sudo nmcli connection down test ; sudo nmcli connection up test
 
 <br>
 
-### KVMのNIC設定
+### 9.KVMのNIC設定
 以下のようにブリッジbr0:ホストデバイス enp0s25を選択します。
 
 
@@ -156,6 +156,7 @@ br0             8000.b86b23007079       no              enp0s25
 <br>
 
 ### 接続に紐づいているIPアドレスの確認
+IPアドレスの確認は以下のようにgrepして確認すると分かりやすいかもしれないです。<br>
 
 ```
 nmcli connection show test | grep ipv4
