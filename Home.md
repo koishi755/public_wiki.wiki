@@ -46,13 +46,26 @@ sudo nmcli connection delete "有線接続 1"
 sudo nmcli connection add type bridge con-name test ifname br0
 ```
 
-### ブリッジ接続作成<br>1. 
+<br>
+
+### ブリッジのSTPを無効化<br>
 
 ```
 sudo nmcli connection modify test bridge.stp no
 ```
 
+<br>
+
+### IPアドレスとゲートウェイの設定<br>
 ```
 sudo nmcli connection modify test ipv4.method manual ipv4.addresses 192.168.10.40/24 ipv4.gateway 192.168.10.11. 
+```
+
+<br>
+
+### 物理デバイスの追加
+
+```
+sudo nmcli connection add type bridge-slave con-name test_slave-enp0s25 ifname enp0s25 master br0
 ```
 
