@@ -109,3 +109,13 @@ sudo nmcli connection add type ethernet con-name test ifname eth0
 ```
 sudo nmcli connection modify test ipv4.method manual ipv4.addresses 192.168.10.50/24 
 ```
+
+<br>
+
+### 4.接続の有効化
+
+```
+sudo nmcli connection down test ; sudo nmcli connection up test
+```
+
+<br>
