@@ -79,5 +79,8 @@ sudo nmcli connection down test ; sudo nmcli connection up test
 
 <br>
 
-### 
+### KVMのNIC設定
+以下のようにブリッジbr0:ホストデバイス enp0s25を選択します。
 
+
+![](https://github.com/koishi755/public_linux/blob/main/kvm_nic.png)
