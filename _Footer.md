@@ -1,1 +1,1 @@
-[KVM](https://github.com/koishi755/public_linux/wiki)
+[KVM](https://github.com/koishi755/public_linux/wiki/KVM%E3%81%A8%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8%E6%8E%A5%E7%B6%9A)
