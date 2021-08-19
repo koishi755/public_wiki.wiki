@@ -19,7 +19,7 @@ lo      loopback  管理無し  --
 ```
 
 <br>
-### 接続確認
+### 接続確認<br>
 ```
 nmcli con  show
 ```
