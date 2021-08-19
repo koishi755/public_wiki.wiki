@@ -42,5 +42,11 @@ sudo nmcli connection delete "有線接続 1"
 
 ### ブリッジ接続作成<br>
 
+```
+sudo nmcli connection add type bridge con-name test ifname br0
+```
+
+### ブリッジ接続作成<br>
+
 
 
