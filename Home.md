@@ -95,8 +95,17 @@ Ubuntuで行った、以下の作業を行う<br>
 3.不要な接続を削除<br>
 <br>
 
-### 2.IPアドレスの設定
+### 2.接続の追加
+以下のように接続を追加します。今回はtypeがethernetとなっているので注意が必要です。
 
 ```
 sudo nmcli connection add type ethernet con-name test ifname eth0
+```
+
+<br>
+
+### 3.IPアドレスの設定
+
+```
+sudo nmcli connection modify test ipv4.method manual ipv4.addresses 192.168.10.50/24 
 ```
