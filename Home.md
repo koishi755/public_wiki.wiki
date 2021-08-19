@@ -136,6 +136,8 @@ ping 192.168.10.50
 
 これでWindowsからSUSEへ疎通できたと思います。
 
+<br>
+
 ## その他確認
 ### ブリッジの確認
 
@@ -150,4 +152,39 @@ bridge name     bridge id               STP enabled     interfaces
 br0             8000.b86b23007079       no              enp0s25
                                                         vnet0
 ```
+
+<br>
+
+### 接続に紐づいているIPアドレスの確認
+
+```
+nmcli connection show test | grep ipv4
+```
+
+```
+ipv4.method:                            manual
+ipv4.dns:                               --
+ipv4.dns-search:                        --
+ipv4.dns-options:                       --
+ipv4.dns-priority:                      0
+ipv4.addresses:                         192.168.10.40/24
+ipv4.gateway:                           192.168.10.1
+ipv4.routes:                            --
+ipv4.route-metric:                      -1
+ipv4.route-table:                       0 (unspec)
+ipv4.routing-rules:                     --
+ipv4.ignore-auto-routes:                いいえ
+ipv4.ignore-auto-dns:                   いいえ
+ipv4.dhcp-client-id:                    --
+ipv4.dhcp-iaid:                         --
+ipv4.dhcp-timeout:                      0 (default)
+ipv4.dhcp-send-hostname:                はい
+ipv4.dhcp-hostname:                     --
+ipv4.dhcp-fqdn:                         --
+ipv4.dhcp-hostname-flags:               0x0 (none)
+ipv4.never-default:                     いいえ
+ipv4.may-fail:                          はい
+ipv4.dad-timeout:                       -1 (default)
+```
+
 
