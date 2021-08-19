@@ -12,3 +12,13 @@ KVM内に仮想ブリッジを作成してWindowsとSUSEを同じネットワー
 ```
 nmcli device
 ```
+
+DEVICE  TYPE      STATE     CONNECTION
+eth0    ethernet  接続済み  有線接続 1
+lo      loopback  管理無し  --
+
+
+
+<br>
+### 
+
