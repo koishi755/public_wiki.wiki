@@ -46,7 +46,13 @@ sudo nmcli connection delete "有線接続 1"
 sudo nmcli connection add type bridge con-name test ifname br0
 ```
 
-### ブリッジ接続作成<br>
+### ブリッジ接続作成<br>1. 
 
+```
+sudo nmcli connection modify test bridge.stp no
+```
 
+```
+sudo nmcli connection modify test ipv4.method manual ipv4.addresses 192.168.10.40/24 ipv4.gateway 192.168.10.11. 
+```
 
