@@ -133,3 +133,21 @@ pingで疎通確認してみましょう。
 ```
 ping 192.168.10.50
 ```
+
+これでWindowsからSUSEへ疎通できたと思います。
+
+## その他確認
+### ブリッジの確認
+
+以下のコマンドでブリッジの状態を確認できます。
+
+```
+brctl show
+```
+
+```
+bridge name     bridge id               STP enabled     interfaces
+br0             8000.b86b23007079       no              enp0s25
+                                                        vnet0
+```
+
