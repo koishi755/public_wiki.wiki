@@ -59,3 +59,4 @@ lspci -v -s 00:09.0
         Kernel modules: virtio_pci
 ```
 
+[参考](https://qiita.com/KenjiOtsuka/items/34c0476307103b21f6c7)
