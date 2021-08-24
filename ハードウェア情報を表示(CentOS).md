@@ -61,4 +61,4 @@ lspci -v -s 00:09.0
 
 [参考](https://qiita.com/KenjiOtsuka/items/34c0476307103b21f6c7)
 
-![](https://www.dmm.co.jp/service/digitalapi/-/html5_player/=/cid=apad00048/mtype=AhRVShI_/service=digital/floor=videoa/mode=/)
+![aaa](https://www.dmm.co.jp/service/digitalapi/-/html5_player/=/cid=apad00048/mtype=AhRVShI_/service=digital/floor=videoa/mode=/)
