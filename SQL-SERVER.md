@@ -244,7 +244,6 @@ BEGIN
   END CATCH
 
 -- 正常終了返す
-  PRINT 
   RETURN 0;
 
 END
