@@ -323,3 +323,8 @@ BEGIN
 
 END
 ```
+
+
+```
+sp_helptext @objname = 'STUDENT_PROCEDURE'
+```
