@@ -69,9 +69,9 @@ INSERT INTO STUDENT(
     class
 )
 VALUES(
-    koishi,
+    "koishi",
     16,
-    1-A
+    "1-A"
 );
 ```
 
