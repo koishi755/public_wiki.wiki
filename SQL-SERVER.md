@@ -268,6 +268,15 @@ EXECUTE STUDENT_PROCEDURE 1, 0;
 ### ストアドプロシージャの取得
 
 ```
-SELECT * FROM sys.TEST_DB
-WHERE = 'P';
+SELECT * FROM sys.objects
+WHERE type = 'P';
+```
+
+### ストアドプロシージャの削除
+```
+DROP PROCUDURE [ストアドプロシージャ名];
+```
+
+```
+DROP PROCUDURE STUDENT;
 ```
