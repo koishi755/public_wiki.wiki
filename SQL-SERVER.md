@@ -274,9 +274,9 @@ WHERE type = 'P';
 
 ### ストアドプロシージャの削除
 ```
-DROP PROCUDURE [ストアドプロシージャ名];
+DROP PROCEDURE [ストアドプロシージャ名];
 ```
 
 ```
-DROP PROCUDURE STUDENT;
+DROP PROCEDURE STUDENT_PROCEDURE;
 ```
