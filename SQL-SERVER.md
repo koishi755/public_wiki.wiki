@@ -334,9 +334,11 @@ get.sqlを作成。
 EXECUTE sp_helptext @objname = '$(param1)';
 ```
 
-#### 2.
+#### 2.実行結果をファイルに出力
+
+以下の例では、「STUDENT_PROCEDURE.sql」というファイルに結果を取得
 
 ```
 $object_name = "STUDENT_PROCEDURE"
-sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd -d TEST_DB -i get.sql -v param1=$object_name　-s ',' -W -h -1 -o $object_name.sql
+sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd -d TEST_DB -i get.sql -v param1=$object_name　-s ',' -W -h -1 -o "$object_name.sql"
 ```
