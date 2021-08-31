@@ -342,3 +342,5 @@ EXECUTE sp_helptext @objname = '$(param1)';
 $object_name = "STUDENT_PROCEDURE"
 sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd -d TEST_DB -i get.sql -v param1=$object_name　-s ',' -W -h -1 -o "$object_name.sql"
 ```
+
+[気になる](https://www.it-mure.jp.net/ja/sql-server/sql-server-2012%EF%BC%9A%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%8B%E3%82%89%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B/l958327940/)
