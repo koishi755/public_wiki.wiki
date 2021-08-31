@@ -59,6 +59,7 @@ CREATE TABLE [テーブル名]
 ```
 CREATE TABLE STUDENT
 (
+    id int
     name varchar(50),
     age float,
     class varchar(50)
