@@ -98,7 +98,7 @@ sqlcmd -S [サーバー] -d [DB名] -i [SQLファイル名] -s, -W -h -1 -o [出
 実行例
 
 ```
-sqlcmd -S 192.168.10.60 -U sa -P Testpass -d TEST_DB -i test.sql -s, -W -h -1 -o result.csv
+sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd -d TEST_DB -i test.sql -s ',' -W -h -1 -o result.csv
 ```
 
 
