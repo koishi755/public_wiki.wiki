@@ -80,12 +80,12 @@ VALUES(
 
 ### クエリの実行結果をファイルにアウトプット
 ```
-sqlcmd -E -S [サーバー] -d [DB名] -i [SQLファイル名] -s, -W -h -1 -o [出力ファイル名]
+sqlcmd -S [サーバー] -d [DB名] -i [SQLファイル名] -s, -W -h -1 -o [出力ファイル名]
 ```
 
 <br>
 実行例
 
 ```
-sqlcmd -E -S 192.168.10.60 -d TEST_DB -i test.sql -s, -W -h -1 -o result.csv
+sqlcmd -S 192.168.10.60 -U sa -P Testpass -d TEST_DB -i test.sql -s, -W -h -1 -o result.csv
 ```
