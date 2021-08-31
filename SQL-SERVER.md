@@ -218,8 +218,8 @@ END
 ```
 CREATE PROCEDURE STUDENT_PROCEDURE
 @param1 INT,
-@param2 INT
-@param3 INT = 3,
+@param2 INT,
+@param3 INT = 3
 
 AS
 BEGIN
