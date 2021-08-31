@@ -26,6 +26,9 @@ CREATE TABLE [テーブル名]
 );
 ```
 
+<br>
+実行例
+
 ```
 CREATE TABLE STUDENT
 (
@@ -34,6 +37,15 @@ CREATE TABLE STUDENT
     class varchar(50)
 );
 ```
+
+<br>
+
+### テーブルの削除
+```
+DROP TABLE [テーブル名];
+```
+
+<br>
 
 ### クエリの実行結果をファイルにアウトプット
 ```
