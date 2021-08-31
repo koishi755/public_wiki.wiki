@@ -290,6 +290,36 @@ BEGIN
   DROP PROCEDURE STUDENT_PROCEDURE;
 END
 
+CREATE PROCEDURE STUDENT_PROCEDURE
+@param1 INT,
+@param2 INT,
+@param3 INT = 3
 
+AS
+BEGIN
+  SET NOCOUNT ON;
+  
+  BEGIN TRY
 
+-- データの取得
+  SELECT
+    id,
+    name
+  FROM
+    STUDENT
+  WHERE
+    id = @param1
+  END TRY
+
+-- 発生したエラーを取得
+  BEGIN CATCH
+  SELECT
+    ERROR_NUMBER() AS err_num
+
+  END CATCH
+
+-- 正常終了返す
+  RETURN 0;
+
+END
 ```
