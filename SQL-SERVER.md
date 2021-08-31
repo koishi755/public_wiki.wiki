@@ -217,8 +217,9 @@ END
 
 ```
 CREATE PROCEDURE STUDENT_PROCEDURE
-@param1 INT = 1,
+@param1 INT,
 @param2 INT
+@param3 INT = 3,
 
 AS
 BEGIN
@@ -249,3 +250,14 @@ BEGIN
 END
 ```
 
+<br>
+
+### ストアドプロシージャの実行
+
+```
+EXECUTE [ストアドプロシージャ名] [パラメータ１], [パラメータ２];
+```
+
+```
+EXECUTE STUDENT_PROCEDURE 1, 0;
+```
