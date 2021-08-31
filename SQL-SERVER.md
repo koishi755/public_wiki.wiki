@@ -26,6 +26,15 @@ CREATE TABLE [テーブル名]
 );
 ```
 
+```
+CREATE TABLE STUDENT
+(
+    name varchar(50),
+    age float,
+    class varchar(50)
+);
+```
+
 ### クエリの実行結果をファイルにアウトプット
 ```
 sqlcmd -E -S [サーバー] -d [DB名] -i [SQLファイル名] -s, -W -h -1 -o [出力ファイル名]
