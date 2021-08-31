@@ -220,6 +220,8 @@ CREATE PROCEDURE STUDENT_PROCEDURE
 @param1 INT,
 @param2 INT
 
+SET @param1 = 1;
+
 AS
 BEGIN
   SET NOCOUNT ON;
@@ -227,6 +229,26 @@ BEGIN
   BEGIN TRY
 
 -- データの取得
+  SELECT
+    id,
+    name
+  FROM
+    STUDENT
+  WHERE
+    id = @param1
+  END TRY
+
+-- 発生したエラーを取得
+  BEGIN CATCH
+  SELECT
+    ERROR_NUMBER() AS err_num
+
+  END CATCH
+
+-- 正常終了返す
+  PRINT 
+  RETURN 0;
+
 END
 ```
 
