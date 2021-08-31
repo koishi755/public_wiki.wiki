@@ -154,12 +154,29 @@ SET @[変数名] = [値];
 SELECT @[変数名] = [値];
 ```
 
-
-
 <br>
 
 ```
 DECLARE @name varchar(50);
-SET @name = "koishi";
+SELECT @name = name FROM dbo.STUDENT
+WHERE id = 1;
 PRINT @name;
+```
+
+<br>
+
+### 演算
+変数は演算子を用いて演算が可能です。
+
+```
+DECLARE @a INT;
+SET @a = 10;
+
+DECLARE @b INT;
+SET @b = 20;
+
+DECLARE @answer INT;
+SET @answer = @a + @b;
+
+PRINT @answer;
 ```
