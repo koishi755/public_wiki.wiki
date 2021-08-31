@@ -180,3 +180,19 @@ SET @answer = @a + @b;
 
 PRINT @answer;
 ```
+
+#### 文字列の結合
+
+
+```
+DECLARE @c varchar(50);
+SET @c = 'テスト';
+
+DECLARE @d varchar(50);
+SET @d = '結合';
+
+DECLARE @answer varchar(50);
+SET @answer = @c + @d;
+
+PRINT @answer;
+```
