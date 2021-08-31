@@ -122,6 +122,8 @@ sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd -d TEST_DB -i test.sql -s ',' -W -h -1
 test.sqlの中
 
 ```
+SET NOCOUNT ON;
+
 SELECT * FROM dbo.student;
 ```
 
