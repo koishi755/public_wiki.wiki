@@ -49,7 +49,7 @@ DROP TABLE [テーブル名];
 
 ### テーブルにデータを追加
 ```
-INSERT INTO[テーブル名](
+INSERT INTO [テーブル名](
     [列名１],
     [列名２]
 )
@@ -63,7 +63,7 @@ VALUES(
 
 実行例
 ```
-INSERT INTO[STUDENT](
+INSERT INTO STUDENT(
     name,
     age,
     class
