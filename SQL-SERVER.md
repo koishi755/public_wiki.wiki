@@ -2,6 +2,15 @@
 ```
 sqlcmd -S [サーバー名] -U [ユーザー名] -P [パスワード]
 ```
+
+<br>
+実行例
+
+```
+sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd
+```
+
+
 <br>
 
 ### DBへの接続
@@ -93,5 +102,5 @@ sqlcmd -S 192.168.10.60 -U sa -P Testpass -d TEST_DB -i test.sql -s, -W -h -1 -o
 
 ### パスワード変更
 ```
-sp_password @new='password', @loginname='sa';
+sp_password @new='P@ssw0rd', @loginame='sa';
 ```
