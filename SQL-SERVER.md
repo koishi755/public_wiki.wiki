@@ -261,3 +261,13 @@ EXECUTE [ストアドプロシージャ名] [パラメータ１], [パラメー�
 ```
 EXECUTE STUDENT_PROCEDURE 1, 0;
 ```
+
+<br>
+
+
+### ストアドプロシージャの取得
+
+```
+SELECT * FROM sys.TEST_DB
+WHERE = 'P';
+```
