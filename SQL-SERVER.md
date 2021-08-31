@@ -117,6 +117,14 @@ sqlcmd -S [サーバー] -d [DB名] -i [SQLファイル名] -s, -W -h -1 -o [出
 sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd -d TEST_DB -i test.sql -s ',' -W -h -1 -o result.csv
 ```
 
+<br>
+
+test.sqlの中
+
+```
+SELECT * FROM dbo.student;
+```
+
 
 ### パスワード変更
 ```
