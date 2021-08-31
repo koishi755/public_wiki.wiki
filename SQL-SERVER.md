@@ -133,6 +133,8 @@ SELECT * FROM dbo.student;
 sp_password @new='P@ssw0rd', @loginame='sa';
 ```
 
+<br>
+
 ## Transact-SQL
 ### 変数の定義
 
@@ -140,3 +142,21 @@ sp_password @new='P@ssw0rd', @loginame='sa';
 DECLARE @[変数名] [データ型];
 ```
 
+### 変数に値をセット
+```
+SET @[変数名] = [値];
+```
+
+```
+SELECT @[変数名] = [値];
+```
+
+
+
+<br>
+
+```
+DECLARE @name varchar(50);
+SET @name = "koishi";
+PRINT @name;
+```
