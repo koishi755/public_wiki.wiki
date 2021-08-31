@@ -132,3 +132,11 @@ SELECT * FROM dbo.student;
 ```
 sp_password @new='P@ssw0rd', @loginame='sa';
 ```
+
+## Transact-SQL
+### 変数の定義
+
+```
+DECLARE @[変数名] [データ型];
+```
+
