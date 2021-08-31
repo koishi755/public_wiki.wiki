@@ -59,7 +59,7 @@ CREATE TABLE [テーブル名]
 ```
 CREATE TABLE STUDENT
 (
-    id int
+    id int,
     name varchar(50),
     age float,
     class varchar(50)
@@ -92,11 +92,13 @@ VALUES(
 実行例
 ```
 INSERT INTO STUDENT(
+    id,
     name,
     age,
     class
 )
 VALUES(
+    1,
     "koishi",
     16,
     "1-A"
