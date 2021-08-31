@@ -209,8 +209,24 @@ AS
 BEGIN
   (クエリ群)
 END
+```
 
+<br>
 
+実行例
 
+```
+CREATE PROCEDURE STUDENT_PROCEDURE
+@param1 INT,
+@param2 INT
+
+AS
+BEGIN
+  SET NOCOUNT ON;
+  
+  BEGIN TRY
+
+-- データの取得
+END
 ```
 
