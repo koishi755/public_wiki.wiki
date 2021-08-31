@@ -196,3 +196,21 @@ SET @answer = @c + @d;
 
 PRINT @answer;
 ```
+
+### ストアドプロシージャ
+
+ストアドプロシージャの作成
+```
+CREATE PROCEDURE [ストアドプロシージャ名]
+[] [],
+[] []
+
+AS
+BEGIN
+  (クエリ群)
+END
+
+
+
+```
+
