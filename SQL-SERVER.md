@@ -217,10 +217,8 @@ END
 
 ```
 CREATE PROCEDURE STUDENT_PROCEDURE
-@param1 INT,
+@param1 INT = 1,
 @param2 INT
-
-SET @param1 = 1;
 
 AS
 BEGIN
