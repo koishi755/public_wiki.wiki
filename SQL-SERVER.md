@@ -47,6 +47,37 @@ DROP TABLE [テーブル名];
 
 <br>
 
+### テーブルにデータを追加
+```
+INSERT INTO[テーブル名](
+    [列名１],
+    [列名２]
+)
+VALUES(
+    [値１],
+    [値２]
+);
+```
+
+<br>
+
+実行例
+```
+INSERT INTO[STUDENT](
+    name,
+    age,
+    class
+)
+VALUES(
+    koishi,
+    16,
+    1-A
+);
+```
+
+
+<br>
+
 ### クエリの実行結果をファイルにアウトプット
 ```
 sqlcmd -E -S [サーバー] -d [DB名] -i [SQLファイル名] -s, -W -h -1 -o [出力ファイル名]
