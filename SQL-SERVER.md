@@ -325,6 +325,18 @@ END
 ```
 
 
+### ストアドプロシージャの構造を取得
+#### 1.SQLファイルを作成
+
+get.sqlを作成。
+
 ```
-sp_helptext @objname = 'STUDENT_PROCEDURE'
+EXECUTE sp_helptext @objname = '$(param1)';
+```
+
+#### 2.
+
+```
+$object_name = "STUDENT_PROCEDURE"
+sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd -d TEST_DB -i get.sql -v param1=$object_name　-s ',' -W -h -1 -o $object_name.sql
 ```
