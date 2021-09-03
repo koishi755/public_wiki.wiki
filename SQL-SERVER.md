@@ -277,7 +277,9 @@ WHERE type = 'P';
 DROP PROCEDURE [ストアドプロシージャ名];
 ```
 <br>
+
 実行例
+
 ```
 DROP PROCEDURE STUDENT_PROCEDURE;
 ```
