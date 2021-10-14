@@ -3,8 +3,21 @@
 ```
 test = '  abc  '
 test.strip()
-pritn(test)
+print(test)
 ```
+
+文字列の存在確認
+
+```
+test_str = 'JavaScriptとPython'
+str_check = 'Python' in test_str
+if str_check == True:
+    print('Pythonが含まれています')
+
+
+```
+
+
 
 文字列を時刻型に変換
 ```
