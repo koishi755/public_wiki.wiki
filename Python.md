@@ -28,3 +28,10 @@ test_date = datetime.datetime.strptime(test_date, '%Y%m%d')
 result = type(test_date)
 pritn(result)
 ```
+
+```
+two_day_ago = datetime.datetime.today() - datetime.timedelta(days=2)
+if two_day_ago >= test_date:
+    print('test_date'は２日前の日付です。)
+```
+    
