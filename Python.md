@@ -35,4 +35,11 @@ two_day_ago = datetime.datetime.today() - datetime.timedelta(days=2)
 if two_day_ago >= test_date:
     print('test_dateは２日前の日付です。')
 ```
-    
+<br>
+
+日付を文字列に変換
+```
+import datetime
+now = datetime.datetime.now()
+today = f"{now:%Y-%m-%d %H:%M:%S}"
+```
