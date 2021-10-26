@@ -307,3 +307,7 @@ sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd -d TEST_DB -i get.sql -v param1=$objec
 ```
 
 [気になる](https://www.it-mure.jp.net/ja/sql-server/sql-server-2012%EF%BC%9A%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%8B%E3%82%89%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B/l958327940/)
+
+# バージョン６
+環境設定は以下から
+![環境設定](https://github.com/koishi755/public_wiki/blob/main/%E7%94%BB%E5%83%8F/SQL2.png)
