@@ -68,6 +68,19 @@ CREATE TABLE STUDENT
 
 <br>
 
+### テーブルの存在確認
+
+```
+select name from sys.objects where name='[テーブル名]' ;
+```
+
+実行例
+```
+select name from sys.objects where name='STUDENT' ;
+```
+
+
+
 ### テーブルの削除
 ```
 DROP TABLE [テーブル名];
