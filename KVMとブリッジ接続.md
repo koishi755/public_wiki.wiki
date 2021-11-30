@@ -89,7 +89,7 @@ sudo nmcli connection modify test bridge.stp no
 
 ### 6.IPアドレスとゲートウェイの設定<br>
 ```
-sudo nmcli connection modify test ipv4.method manual ipv4.addresses 192.168.10.40/24 ipv4.gateway 192.168.10.11. 
+sudo nmcli connection modify test ipv4.method manual ipv4.addresses 192.168.10.40/24 ipv4.gateway 192.168.10.1
 ```
 
 <br>
