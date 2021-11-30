@@ -61,12 +61,6 @@ sudo nmcli connection delete "有線接続 1"
 sudo nmcli connection delete 07e33c91-dd42-3f00-aabe-6d510106fab7
 ```
 
-有線接続作成
-```
-sudo nmcli connection add type ethernet con-name enp0s25_con ifname enp0s25
-sudo nmcli connection modify enp0s25_con ipv4.method manual ipv4.addresses 192.168.10.20/24
-sudo nmcli connection down enp0s25_con ; sudo nmcli connection up enp0s25_con
-```
 
 <br>
 
@@ -228,6 +222,13 @@ ipv4.dhcp-hostname-flags:               0x0 (none)
 ipv4.never-default:                     いいえ
 ipv4.may-fail:                          はい
 ipv4.dad-timeout:                       -1 (default)
+```
+
+### 有線接続作成
+```
+sudo nmcli connection add type ethernet con-name enp0s25_con ifname enp0s25
+sudo nmcli connection modify enp0s25_con ipv4.method manual ipv4.addresses 192.168.10.20/24
+sudo nmcli connection down enp0s25_con ; sudo nmcli connection up enp0s25_con
 ```
 
 
