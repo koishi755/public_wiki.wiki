@@ -50,6 +50,11 @@ NAME        UUID                                  TYPE      DEVICE
 sudo nmcli connection delete "有線接続 1"
 ```
 
+```
+sudo nmcli connection add type ethernet con-name enp0s25_con ifname enp0s25
+```
+
+
 <br>
 以下のようにUUIDを指定しても削除できます。
 
