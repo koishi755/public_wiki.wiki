@@ -331,6 +331,16 @@ tmpfs                     370M     0  370M    0% /run/user/1000
 
 # 6. ボリュームグループの追加
 
+追加するPVを作成する
+```
+pvcreate /dev/vdd
+```
+
+作成したPVをボリュームグループへ追加
+```
+vgextend testvg /dev/vdd
+```
+
 <pre>
 [root@localhost ~]# vgdisplay 
   --- Volume group ---
