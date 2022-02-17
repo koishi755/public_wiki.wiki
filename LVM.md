@@ -191,3 +191,21 @@ vgdisplay testvg
   VG UUID               gCJhhD-wWZy-5dGl-teua-xhaP-deNh-ZRkT7B
 </pre>
 
+# 3. 論理ボリュームの作成
+
+```
+lvcreate -L 500M -n lv01 testvg 
+```
+
+```
+lvcreate -L 300M -n lv02 testvg 
+```
+
+<pre>
+[root@localhost ~]# lvcreate -L 500M -n lv01 testvg 
+  Logical volume "lv01" created.
+[root@localhost ~]# 
+[root@localhost ~]# 
+[root@localhost ~]# lvcreate -L 300M -n lv02 testvg 
+  Logical volume "lv02" created.
+</pre>
