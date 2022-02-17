@@ -458,7 +458,8 @@ lvextend -L +200M /dev/testvg/lv01
 xfs_growfs /lv01_mount/
 ```
 
-ファイルシステムがext2、ext3、ext4の場合はresize2fsを使う
+ファイルシステムがext2、ext3、ext4の場合はresize2fsを使う　<br>
+ファイルシステムの種類は　df -T　で確認
 
 ```
 resize2fs /lv01_mount/
