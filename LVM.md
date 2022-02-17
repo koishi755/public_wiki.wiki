@@ -458,6 +458,11 @@ lvextend -L +200M /dev/testvg/lv01
 xfs_growfs /lv01_mount/
 ```
 
+ファイルシステムがext2、ext3、ext4の場合はresize2fsを使う
+
+```
+resize2fs /lv01_mount/
+```
 
 <pre>
 [root@localhost ~]# df -h
