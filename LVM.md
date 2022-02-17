@@ -291,3 +291,26 @@ lvdisplay
 ```
 mkfs.xfs /dev/testvg/lv01
 ```
+
+<pre>
+[root@localhost ~]# mkfs.xfs /dev/testvg/lv01
+meta-data=/dev/testvg/lv01       isize=512    agcount=4, agsize=32000 blks
+         =                       sectsz=512   attr=2, projid32bit=1
+         =                       crc=1        finobt=0, sparse=0
+data     =                       bsize=4096   blocks=128000, imaxpct=25
+         =                       sunit=0      swidth=0 blks
+naming   =version 2              bsize=4096   ascii-ci=0 ftype=1
+log      =internal log           bsize=4096   blocks=855, version=2
+         =                       sectsz=512   sunit=0 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+</pre>
+
+# 5. マウント
+
+```
+mkdir /lv01_mount
+```
+```
+mount /dev/testvg/lv01 /lv01_mount
+```
+
