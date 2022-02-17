@@ -436,3 +436,67 @@ vgextend testvg /dev/vdd
   Free  PE / Size       1845 / <7.21 GiB
   VG UUID               gCJhhD-wWZy-5dGl-teua-xhaP-deNh-ZRkT7B
 </pre>
+
+
+# 7. LVの追加
+
+```
+lvextend -L +200M /dev/testvg/lv01
+```
+
+
+<pre>
+[root@localhost ~]# lvextend -L +200M /dev/testvg/lv01
+  Size of logical volume testvg/lv01 changed from 500.00 MiB (125 extents) to 700.00 MiB (175 extents).
+  Logical volume testvg/lv01 successfully resized.
+</pre>
+
+
+# ファイルシステムの拡張
+
+```
+xfs_growfs /lv01_mount/
+```
+
+
+<pre>
+[root@localhost ~]# df -h
+ファイルシス            サイズ  使用  残り 使用% マウント位置
+devtmpfs                  1.8G     0  1.8G    0% /dev
+tmpfs                     1.9G     0  1.9G    0% /dev/shm
+tmpfs                     1.9G  9.4M  1.8G    1% /run
+tmpfs                     1.9G     0  1.9G    0% /sys/fs/cgroup
+/dev/mapper/centos-root    17G  9.8G  7.3G   58% /
+/dev/vda1                1014M  184M  831M   19% /boot
+tmpfs                     370M   12K  370M    1% /run/user/42
+tmpfs                     370M     0  370M    0% /run/user/1000
+/dev/mapper/testvg-lv01   497M   26M  472M    6% /lv01_mount
+
+
+[root@localhost ~]# xfs_growfs /lv01_mount/
+
+
+meta-data=/dev/mapper/testvg-lv01 isize=512    agcount=4, agsize=32000 blks
+         =                       sectsz=512   attr=2, projid32bit=1
+         =                       crc=1        finobt=0 spinodes=0
+data     =                       bsize=4096   blocks=128000, imaxpct=25
+         =                       sunit=0      swidth=0 blks
+naming   =version 2              bsize=4096   ascii-ci=0 ftype=1
+log      =internal               bsize=4096   blocks=855, version=2
+         =                       sectsz=512   sunit=0 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+data blocks changed from 128000 to 179200
+
+
+[root@localhost ~]# df -h
+ファイルシス            サイズ  使用  残り 使用% マウント位置
+devtmpfs                  1.8G     0  1.8G    0% /dev
+tmpfs                     1.9G     0  1.9G    0% /dev/shm
+tmpfs                     1.9G  9.4M  1.8G    1% /run
+tmpfs                     1.9G     0  1.9G    0% /sys/fs/cgroup
+/dev/mapper/centos-root    17G  9.8G  7.3G   58% /
+/dev/vda1                1014M  184M  831M   19% /boot
+tmpfs                     370M   12K  370M    1% /run/user/42
+tmpfs                     370M     0  370M    0% /run/user/1000
+/dev/mapper/testvg-lv01   697M   26M  672M    4% /lv01_mount
+</pre>
