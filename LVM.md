@@ -314,3 +314,115 @@ mkdir /lv01_mount
 mount /dev/testvg/lv01 /lv01_mount
 ```
 
+<pre>
+[root@localhost ~]# df -h
+ファイルシス            サイズ  使用  残り 使用% マウント位置
+devtmpfs                  1.8G     0  1.8G    0% /dev
+tmpfs                     1.9G     0  1.9G    0% /dev/shm
+tmpfs                     1.9G  9.4M  1.8G    1% /run
+tmpfs                     1.9G     0  1.9G    0% /sys/fs/cgroup
+/dev/mapper/centos-root    17G  9.8G  7.3G   58% /
+/dev/vda1                1014M  184M  831M   19% /boot
+tmpfs                     370M   12K  370M    1% /run/user/42
+tmpfs                     370M     0  370M    0% /run/user/1000
+/dev/mapper/testvg-lv01   497M   26M  472M    6% /lv01_mount
+</pre>
+
+
+# 6. ボリュームグループの追加
+
+<pre>
+[root@localhost ~]# vgdisplay 
+  --- Volume group ---
+  VG Name               centos
+  System ID             
+  Format                lvm2
+  Metadata Areas        1
+  Metadata Sequence No  3
+  VG Access             read/write
+  VG Status             resizable
+  MAX LV                0
+  Cur LV                2
+  Open LV               2
+  Max PV                0
+  Cur PV                1
+  Act PV                1
+  VG Size               <19.00 GiB
+  PE Size               4.00 MiB
+  Total PE              4863
+  Alloc PE / Size       4863 / <19.00 GiB
+  Free  PE / Size       0 / 0   
+  VG UUID               pojh7M-XgPI-43P9-8U4k-s0hr-IWYC-9tUcJC
+   
+  --- Volume group ---
+  VG Name               testvg
+  System ID             
+  Format                lvm2
+  Metadata Areas        2
+  Metadata Sequence No  3
+  VG Access             read/write
+  VG Status             resizable
+  MAX LV                0
+  Cur LV                2
+  Open LV               1
+  Max PV                0
+  Cur PV                2
+  Act PV                2
+  VG Size               5.99 GiB
+  PE Size               4.00 MiB
+  Total PE              1534
+  Alloc PE / Size       200 / 800.00 MiB
+  Free  PE / Size       1334 / 5.21 GiB
+  VG UUID               gCJhhD-wWZy-5dGl-teua-xhaP-deNh-ZRkT7B
+
+
+[root@localhost ~]# pvcreate /dev/vdd
+  Physical volume "/dev/vdd" successfully created.
+
+
+[root@localhost ~]# vgextend testvg /dev/vdd
+  Volume group "testvg" successfully extended
+
+[root@localhost ~]# vgdisplay 
+  --- Volume group ---
+  VG Name               centos
+  System ID             
+  Format                lvm2
+  Metadata Areas        1
+  Metadata Sequence No  3
+  VG Access             read/write
+  VG Status             resizable
+  MAX LV                0
+  Cur LV                2
+  Open LV               2
+  Max PV                0
+  Cur PV                1
+  Act PV                1
+  VG Size               <19.00 GiB
+  PE Size               4.00 MiB
+  Total PE              4863
+  Alloc PE / Size       4863 / <19.00 GiB
+  Free  PE / Size       0 / 0   
+  VG UUID               pojh7M-XgPI-43P9-8U4k-s0hr-IWYC-9tUcJC
+   
+  --- Volume group ---
+  VG Name               testvg
+  System ID             
+  Format                lvm2
+  Metadata Areas        3
+  Metadata Sequence No  4
+  VG Access             read/write
+  VG Status             resizable
+  MAX LV                0
+  Cur LV                2
+  Open LV               1
+  Max PV                0
+  Cur PV                3
+  Act PV                3
+  VG Size               <7.99 GiB
+  PE Size               4.00 MiB
+  Total PE              2045
+  Alloc PE / Size       200 / 800.00 MiB
+  Free  PE / Size       1845 / <7.21 GiB
+  VG UUID               gCJhhD-wWZy-5dGl-teua-xhaP-deNh-ZRkT7B
+</pre>
