@@ -1,6 +1,6 @@
 # 1. 物理ボリュームの作成
 
-現在の状況を確認
+現在のストレージ状況を確認
 
 ```
 lsblk
@@ -19,4 +19,22 @@ vdc             252:32   0    1G  0 disk
 vdd             252:48   0    2G  0 disk 
 </pre>
 
-&euro;
+物理ボリュームの状態を確認
+
+```
+pvdisplay
+```
+
+<pre>
+  --- Physical volume ---
+  PV Name               /dev/vda2
+  VG Name               centos
+  PV Size               <19.00 GiB / not usable 3.00 MiB
+  Allocatable           yes (but full)
+  PE Size               4.00 MiB
+  Total PE              4863
+  Free PE               0
+  Allocated PE          4863
+  PV UUID               u2wupu-MQxg-Kz5h-Yd8B-H8dc-Nwt5-Ej9AUN
+</pre>
+
