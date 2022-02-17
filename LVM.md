@@ -89,3 +89,17 @@ PVの状態を確認
   Allocated PE          0
   PV UUID               ev1q3X-dCQo-ZrTM-C85c-dJT1-Sc0b-q0KxdY
 </pre>
+
+PVの状態を確認
+
+```
+pvscan
+```
+
+<pre>
+[root@localhost ~]# pvscan 
+  PV /dev/vda2   VG centos          lvm2 [<19.00 GiB / 0    free]
+  PV /dev/vdc                       lvm2 [1.00 GiB]
+  PV /dev/vdb                       lvm2 [5.00 GiB]
+  Total: 3 [<25.00 GiB] / in use: 1 [<19.00 GiB] / in no VG: 2 [6.00 GiB]
+</pre>
