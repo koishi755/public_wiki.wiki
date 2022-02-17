@@ -50,3 +50,42 @@ pvcreate /dev/vdb /dev/vdc
   Physical volume "/dev/vdc" successfully created.
 </pre>
 
+
+PVの状態を確認
+<pre>
+[root@localhost ~]# pvdisplay 
+  --- Physical volume ---
+  PV Name               /dev/vda2
+  VG Name               centos
+  PV Size               <19.00 GiB / not usable 3.00 MiB
+  Allocatable           yes (but full)
+  PE Size               4.00 MiB
+  Total PE              4863
+  Free PE               0
+  Allocated PE          4863
+  PV UUID               u2wupu-MQxg-Kz5h-Yd8B-H8dc-Nwt5-Ej9AUN
+   
+  "/dev/vdc" is a new physical volume of "1.00 GiB"
+  --- NEW Physical volume ---
+  PV Name               /dev/vdc
+  VG Name               
+  PV Size               1.00 GiB
+  Allocatable           NO
+  PE Size               0   
+  Total PE              0
+  Free PE               0
+  Allocated PE          0
+  PV UUID               Y7QS6X-PkHe-Z5MU-S4l2-StM4-Hrzj-6onQpG
+   
+  "/dev/vdb" is a new physical volume of "5.00 GiB"
+  --- NEW Physical volume ---
+  PV Name               /dev/vdb
+  VG Name               
+  PV Size               5.00 GiB
+  Allocatable           NO
+  PE Size               0   
+  Total PE              0
+  Free PE               0
+  Allocated PE          0
+  PV UUID               ev1q3X-dCQo-ZrTM-C85c-dJT1-Sc0b-q0KxdY
+</pre>
