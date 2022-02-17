@@ -209,3 +209,85 @@ lvcreate -L 300M -n lv02 testvg
 [root@localhost ~]# lvcreate -L 300M -n lv02 testvg 
   Logical volume "lv02" created.
 </pre>
+
+```
+lvdisplay
+```
+
+<pre>
+[root@localhost ~]# lvdisplay 
+  --- Logical volume ---
+  LV Path                /dev/centos/swap
+  LV Name                swap
+  VG Name                centos
+  LV UUID                DPDS6z-YtFl-AUeC-Is41-owyk-Vyhj-8s3lrh
+  LV Write Access        read/write
+  LV Creation host, time localhost, 2022-02-08 17:46:12 +0900
+  LV Status              available
+  # open                 2
+  LV Size                2.00 GiB
+  Current LE             512
+  Segments               1
+  Allocation             inherit
+  Read ahead sectors     auto
+  - currently set to     8192
+  Block device           253:1
+   
+  --- Logical volume ---
+  LV Path                /dev/centos/root
+  LV Name                root
+  VG Name                centos
+  LV UUID                JdAqW8-AkXy-OgQQ-FOQM-9yV9-D2nC-5tMvd1
+  LV Write Access        read/write
+  LV Creation host, time localhost, 2022-02-08 17:46:12 +0900
+  LV Status              available
+  # open                 1
+  LV Size                <17.00 GiB
+  Current LE             4351
+  Segments               1
+  Allocation             inherit
+  Read ahead sectors     auto
+  - currently set to     8192
+  Block device           253:0
+   
+  --- Logical volume ---
+  LV Path                /dev/testvg/lv01
+  LV Name                lv01
+  VG Name                testvg
+  LV UUID                LjKEIi-w0js-BGQS-q6Nm-QftW-Tx6G-hpQFXN
+  LV Write Access        read/write
+  LV Creation host, time localhost.localdomain, 2022-02-17 15:21:18 +0900
+  LV Status              available
+  # open                 0
+  LV Size                500.00 MiB
+  Current LE             125
+  Segments               1
+  Allocation             inherit
+  Read ahead sectors     auto
+  - currently set to     8192
+  Block device           253:2
+   
+  --- Logical volume ---
+  LV Path                /dev/testvg/lv02
+  LV Name                lv02
+  VG Name                testvg
+  LV UUID                pwgAtf-EUJb-Ag4Z-zoO9-2JhH-lK93-yAtSI5
+  LV Write Access        read/write
+  LV Creation host, time localhost.localdomain, 2022-02-17 15:21:34 +0900
+  LV Status              available
+  # open                 0
+  LV Size                300.00 MiB
+  Current LE             75
+  Segments               1
+  Allocation             inherit
+  Read ahead sectors     auto
+  - currently set to     8192
+  Block device           253:3
+</pre>
+
+
+# 4. ファイルシステムの作成
+
+```
+mkfs.xfs /dev/testvg/lv01
+```
