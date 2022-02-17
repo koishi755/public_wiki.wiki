@@ -103,3 +103,10 @@ pvscan
   PV /dev/vdb                       lvm2 [5.00 GiB]
   Total: 3 [<25.00 GiB] / in use: 1 [<19.00 GiB] / in no VG: 2 [6.00 GiB]
 </pre>
+
+
+# 2. ボリュームグループの作成
+
+```
+vgcreate testvg /dev/vdb /dev/vdc
+```
