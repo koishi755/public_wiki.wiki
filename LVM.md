@@ -494,15 +494,15 @@ realtime =none                   extsz=4096   blocks=0, rtextents=0
 data blocks changed from 128000 to 179200
 
 
-[root@localhost ~]# df -h
-ファイルシス            サイズ  使用  残り 使用% マウント位置
-devtmpfs                  1.8G     0  1.8G    0% /dev
-tmpfs                     1.9G     0  1.9G    0% /dev/shm
-tmpfs                     1.9G  9.4M  1.8G    1% /run
-tmpfs                     1.9G     0  1.9G    0% /sys/fs/cgroup
-/dev/mapper/centos-root    17G  9.8G  7.3G   58% /
-/dev/vda1                1014M  184M  831M   19% /boot
-tmpfs                     370M   12K  370M    1% /run/user/42
-tmpfs                     370M     0  370M    0% /run/user/1000
-/dev/mapper/testvg-lv01   697M   26M  672M    4% /lv01_mount
+[root@localhost ~]# df -hT
+ファイルシス            タイプ   サイズ  使用  残り 使用% マウント位置
+devtmpfs                devtmpfs   1.8G     0  1.8G    0% /dev
+tmpfs                   tmpfs      1.9G     0  1.9G    0% /dev/shm
+tmpfs                   tmpfs      1.9G  9.4M  1.8G    1% /run
+tmpfs                   tmpfs      1.9G     0  1.9G    0% /sys/fs/cgroup
+/dev/mapper/centos-root xfs         17G  9.8G  7.3G   58% /
+/dev/vda1               xfs       1014M  184M  831M   19% /boot
+tmpfs                   tmpfs      370M   12K  370M    1% /run/user/42
+tmpfs                   tmpfs      370M     0  370M    0% /run/user/1000
+/dev/mapper/testvg-lv01 xfs        697M   26M  672M    4% /lv01_mount
 </pre>
