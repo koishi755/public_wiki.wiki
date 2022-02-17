@@ -19,7 +19,7 @@ vdc             252:32   0    1G  0 disk
 vdd             252:48   0    2G  0 disk 
 </pre>
 
-物理ボリュームの状態を確認
+PV（物理ボリューム）の状態を確認
 
 ```
 pvdisplay
@@ -36,5 +36,17 @@ pvdisplay
   Free PE               0
   Allocated PE          4863
   PV UUID               u2wupu-MQxg-Kz5h-Yd8B-H8dc-Nwt5-Ej9AUN
+</pre>
+
+PVの作成
+
+```
+pvcreate /dev/vdb /dev/vdc
+```
+
+<pre>
+[root@localhost ~]# pvcreate /dev/vdb /dev/vdc
+  Physical volume "/dev/vdb" successfully created.
+  Physical volume "/dev/vdc" successfully created.
 </pre>
 
