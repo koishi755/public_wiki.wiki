@@ -324,3 +324,8 @@ sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd -d TEST_DB -i get.sql -v param1=$objec
 # バージョン６
 環境設定は以下から
 ![環境設定](https://github.com/koishi755/public_wiki/blob/main/%E7%94%BB%E5%83%8F/SQL2.png)
+
+<br>
+
+# sqlcmdｎインストール
+[インストーラー](https://docs.microsoft.com/ja-jp/sql/tools/sqlcmd-utility?view=sql-server-ver15)
