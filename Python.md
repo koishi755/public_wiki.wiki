@@ -43,3 +43,15 @@ import datetime
 now = datetime.datetime.now()
 today = f"{now:%Y-%m-%d %H:%M:%S}"
 ```
+
+Linux環境で実行
+```
+#! /usr/bin/python3
+import os
+
+print('Hello')
+path = '/root/batch/uesr.txt'
+f = open(path, 'w')
+f.write('') 
+f.close()
+```
