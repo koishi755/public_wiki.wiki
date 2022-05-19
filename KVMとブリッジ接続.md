@@ -97,6 +97,11 @@ sudo nmcli connection modify test bridge.stp no
 sudo nmcli connection modify test ipv4.method manual ipv4.addresses 192.168.10.40/24 ipv4.gateway 192.168.10.1
 ```
 
+ゲートウェイを設定しない場合
+```
+sudo nmcli connection modify test ipv4.method manual ipv4.addresses 172.16.0.10
+```
+
 <br>
 
 ### 7.物理デバイスの追加
