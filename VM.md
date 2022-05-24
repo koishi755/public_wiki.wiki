@@ -1,11 +1,15 @@
 # インポート先のバケット作成
 
+インポート先のバケットを作成
 ```
 aws s3 mb s3://bucket-name
 ```
 
-実行例
+バケットが作成されたことを確認
 ```
-aws s3 mb s3://koishi-kvm-test
-make_bucket: koishi-kvm-test
+aws s3 ls | grep bucket-name
+```
+
+```
+aws s3 cp rac1.qcow2 koishi-kvm-test
 ```
