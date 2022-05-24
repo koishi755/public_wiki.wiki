@@ -11,3 +11,15 @@ unzip awscliv2.zip
 ```
 sudo ./aws/install
 ```
+
+```
+sudo ./aws/install
+```
+
+```
+aws --version
+```
+
+```
+aws configure --profile <IAMユーザー>
+```
