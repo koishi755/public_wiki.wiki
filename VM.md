@@ -11,5 +11,5 @@ aws s3 ls | grep bucket-name
 ```
 
 ```
-aws s3 cp rac1.qcow2 koishi-kvm-test
+aws s3 cp vm1.img s3://koishi-kvm-test
 ```
