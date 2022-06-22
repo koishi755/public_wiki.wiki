@@ -30,6 +30,16 @@ sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd
 
 
 <br>
+### DBの作成
+```
+CREATE DATABASE [DB名];
+```
+
+```
+CREATE DATABASE testdb;
+```
+
+<br>
 
 ### DBへの接続
 ```
