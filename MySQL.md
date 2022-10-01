@@ -94,6 +94,34 @@ mv _pma /var/www/web1/
 ```
 <br>
 
+Apacheの設定ファイルのVirtualHostを以下のように変更。Require ipには接続を許可するIPアドレスを記載します。<br>
+
+```
+vim /etc/httpd/conf/httpd.conf
+```
+
+```
+<VirtualHost *:80>
+    DocumentRoot /var/www/web1
+    DirectoryIndex index.html index.php
+    ServerName web1
+    <Directory /var/www/web1/_pma>
+        AddDefaultCharset UTF-8
+        <IfModule mod_authz_core.c>
+            <RequireAny>
+                Require ip 127.0.0.1
+                Require ip 172.16.0.30/16
+            </RequireAny>
+        </IfModule>
+    </Directory>
+</VirtualHost>
+```
+
+
+
+
+
+
 
 ```
 cd /var/www/web1/_pma
