@@ -74,7 +74,7 @@ mysql -u root -p
 ```
 <br>
 
-phpからの接続用ユーザーを作成
+phpからの接続用ユーザーを作成（PHPからのアクセスではmysql_native_password が必要）
 ```
 CREATE USER testUser IDENTIFIED BY 'Test123-';
 ```
