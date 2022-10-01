@@ -1,10 +1,10 @@
-# 1. Apacheのインストール<br>
+# 1 Apacheのインストール<br>
 
 ```
 yum install httpd
 ```
 
-# 2. Apacheの起動
+# 2 Apacheの起動
 
 　起動<br>
 
@@ -32,7 +32,7 @@ systemctl enable httpd.service
 ```
 <br>
 
-# 3. Firewalld
+# 3 Firewalld
 
 　デフォルトゾーンの設定確認<br>
 ```
@@ -71,7 +71,7 @@ systemctl restart firewalld.service
 dhcpv6-client http https ssh
 ```
 
-# 4. SELinux
+# 4 SELinux
 
 　以下の３つコマンドを実行し、状態を確認します。初期状態ではoffになっていると思います。
 ```
@@ -111,7 +111,7 @@ getsebool -a | grep ' --> on' | grep ^httpd_
 ```
 
 
-# 5. 設定ファイル
+# 5 設定ファイル
 * /etc/httpd/conf/httpd.conf
 * /etc/httpd/conf.d 以下の拡張子が.confのファイル
 * /etc/httpd/conf.modules.d 以下の拡張子が.confのファイル
@@ -119,6 +119,15 @@ getsebool -a | grep ' --> on' | grep ^httpd_
 　設定を変更する前に設定ファイルのバックアップを取得します。
 ```
 cp -p /etc/httpd/conf/httpd.conf /etc/httpd/conf/httpd.conf_bk
+```
+
+## 5-1 ディレクティブ
+
+
+
+　ドキュメントルートの確認
+```
+grep ^DocumentRoot /etc/httpd/conf/httpd.conf
 ```
 
 
