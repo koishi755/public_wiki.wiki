@@ -104,7 +104,7 @@ cp -p config.sample.inc.php config.inc.php
 ```
 
 
-
+setenforce 0
 
 
 
