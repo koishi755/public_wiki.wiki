@@ -150,11 +150,19 @@ mkdir /var/www/web1
 ### Listen
 
 
- Listen ディレクティブは Apache が特定の IP アドレスやポート番号だけを listen するように指定します。<br>
+ Listen ディレクティブは Apache が特定の IP アドレスやポート番号だけを listen するように指定します。初期設定は80となっていると思います。<br>
 
 ```
 [root@localhost cgi-bin]# grep ^Listen /etc/httpd/conf/httpd.conf
 Listen 80
 ```
 
+
+### DirectoryIndex 
+
+クライアントがディレクトリをリクエストしたときに調べる リソースのリスト。デフォルトは「index.html」<br>
+
+```
+grep DirectoryIndex /etc/httpd/conf/httpd.conf
+```
 
