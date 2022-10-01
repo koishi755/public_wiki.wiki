@@ -53,4 +53,12 @@ PHP 8.1.XXのインストール
 yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php
 ```
 
+<br>
+
+ApacheのDocumentRootに以下のファイルを作成します。私の場合は/var/www/web1/info.phpに作成しています。
+```
+<?php phpinfo(); ?>
+```
+
+ブラウザから「http://<IPアドレス>/info.php」にアクセスするとインストールされているPHPの詳細を確認することができます。<br>
 
