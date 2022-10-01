@@ -39,6 +39,9 @@ MySQL のインストール
 yum install mysql-community-server
 ```
 
+<br>
+
+
 MySQLの起動
 ```
 systemctl start mysqld
@@ -55,6 +58,10 @@ service mysqld start
 grep root /var/log/mysqld.log
 ```
 
+<br>
 
+```
+mysql_secure_installation
+```
 
 
