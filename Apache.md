@@ -179,8 +179,76 @@ DirectoryIndex test.html<br>
 
 逆にDocumentRootは以下にtest.htmlがあれば「http://172.16.0.13」へアクセスするとそのファイルが表示されます。<br>
 
+<br>
 
 
 
+### VirtualHost
 
+VirtualHostとは一つのApacheホスト上に複数のWebサイトを構築することができる機能です。設定がファイルに以下のディレクティブを入力します。<br>
+
+
+
+```
+<VirtualHost *:80>
+    DocumentRoot /var/www/web1
+    DirectoryIndex index.html
+    ServerName web1
+</VirtualHost>
+
+<VirtualHost *:80>
+    DocumentRoot /var/www/web2
+    DirectoryIndex index.html
+    ServerName web2
+</VirtualHost>
+```
+
+<br>
+
+/etc/hostsに以下の通り、一つのIPアドレスに対して名前解決を２つします。<br>
+
+```
+172.16.0.13     web1 web2
+```
+
+　以下のようにweb1、web2用にhtmlファイルを作成します。
+
+```
+cat /var/www/web1/index.html
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>htmlテストページ</title>
+  </head>
+
+  <body>
+    <h1>Hello web1</h1>
+  </body>
+</html>
+```
+
+```
+cat /var/www/web2/index.html
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>htmlテストページ</title>
+  </head>
+
+  <body>
+    <h1>Hello web2</h1>
+  </body>
+</html>
+```
+
+
+　以下のコマンドを実行すると返ってくる結果が違うことが分かります。<br>
+
+```
+curl web1
+```
+
+```
+curl web2
+```
 
