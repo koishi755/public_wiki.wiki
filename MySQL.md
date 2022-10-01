@@ -17,7 +17,7 @@ yum localinstall mysql-community-release-el7-{version-number}.noarch.rpm
 
 実際のコマンド
 ```
-yum localinstall mysql-community-release-el7-7.noarch.rpm
+yum localinstall mysql80-community-release-el7-7.noarch.rpm
 ```
 
 リポジトリが追加されたことを確認します。
