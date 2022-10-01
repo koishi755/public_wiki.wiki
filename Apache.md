@@ -147,8 +147,14 @@ DocumentRoot "/var/www/web1"
 mkdir /var/www/web1
 ```
 
+### Listen
 
 
+ Listen ディレクティブは Apache が特定の IP アドレスやポート番号だけを listen するように指定します。<br>
 
+```
+[root@localhost cgi-bin]# grep ^Listen /etc/httpd/conf/httpd.conf
+Listen 80
+```
 
 
