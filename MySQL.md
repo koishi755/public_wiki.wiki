@@ -66,3 +66,47 @@ mysql_secure_installation
 ```
 
 
+# phpmyadmin
+
+以下のサイトからダウンロードできます。<br>
+[phpmyadmin](https://www.phpmyadmin.net/files/)
+
+<br>
+
+
+またはwgetコマンドでダウンロード
+```
+wget --no-check-certificate https://files.phpmyadmin.net/phpMyAdmin/5.2.0/phpMyAdmin-5.2.0-all-languages.zip
+```
+
+<br>
+
+解凍
+```
+unzip phpMyAdmin-5.2.0-all-languages.zip
+```
+<br>
+
+解凍したディレクトリの移動
+```
+mv phpMyAdmin-5.2.0-all-languages _pma
+mv _pma /var/www/web1/
+```
+<br>
+
+
+```
+cd /var/www/web1/_pma
+```
+
+```
+cp -p config.sample.inc.php config.inc.php
+```
+
+
+
+
+
+
+
+
