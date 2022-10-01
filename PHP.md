@@ -98,7 +98,7 @@ htmlの中にPHPを記載することができます。<body></body>の間にPHP
 </html>
 ```
 
-# 03 変数
+# 03 変数と定数
 
 ```
 $test = 123;
@@ -110,5 +110,37 @@ $st_test = '変数のテスト';
 ```
 var_dump($test);
 ```
+
+<br>
+
+
+変数の連結
+```
+$test1 = 123;
+$test2 = 456;
+$test3 = $test1 . $test2;
+var_dump($test3);
+```
+
+<br>
+
+定数
+```
+const MAX = 10;
+const MAX = 20;
+echo MAX;
+```
+
+
+# 04 配列
+
+```
+$array = [1, 2, 3];
+echo $array;
+echo $array[0];
+echo('<br>');
+var_dump($array);
+```
+
 
 
