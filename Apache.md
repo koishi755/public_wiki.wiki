@@ -26,6 +26,15 @@ systemctl stop httpd
 
 # 3. Firewalld
 
+　デフォルトゾーンの設定確認<br>
 ```
 firewall-cmd --list-all
+```
+
+```
+firewall-cmd --add-service=http --zone=public --permanent
+```
+
+```
+firewall-cmd --add-service=https --zone=public --permanent
 ```
