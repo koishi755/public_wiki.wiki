@@ -24,6 +24,11 @@ systemctl status httpd
 systemctl stop httpd
 ```
 
+　自動起動の設定
+```
+systemctl enable httpd.service
+```
+
 # 3. Firewalld
 
 　デフォルトゾーンの設定確認<br>
