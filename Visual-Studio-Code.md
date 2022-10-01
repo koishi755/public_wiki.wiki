@@ -1,5 +1,5 @@
 Visual Studio Codeのダウンロード
 
 
-[visualstudio](https://code.visualstudio.com/download)
+[Visual Studio Code ダウンロード先](https://code.visualstudio.com/download)
 
