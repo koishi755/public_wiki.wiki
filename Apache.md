@@ -166,3 +166,21 @@ Listen 80
 grep DirectoryIndex /etc/httpd/conf/httpd.conf
 ```
 
+<br>
+
+DirectoryIndex を以下のように変更した時、「http://172.16.0.13」へアクセスするとApacheの初期画面が表示されます。「http://172.16.0.13/index.html」にアクセスしないとページが表示されません。<br>
+<br>
+
+
+■変更後<br>
+DirectoryIndex test.html<br>
+
+<br>
+
+逆にDocumentRootは以下にtest.htmlがあれば「http://172.16.0.13」へアクセスするとそのファイルが表示されます。<br>
+
+
+
+
+
+
