@@ -28,7 +28,7 @@ systemctl stop httpd
 
 　デフォルトゾーンの設定確認<br>
 ```
-firewall-cmd --list-all
+firewall-cmd --list-services --zone=public
 ```
 
 ```
