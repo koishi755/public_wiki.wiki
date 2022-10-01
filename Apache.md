@@ -45,3 +45,14 @@ firewall-cmd --add-service=http --zone=public --permanent
 ```
 firewall-cmd --add-service=https --zone=public --permanent
 ```
+
+fiewwalldの再起動
+```
+systemctl restart firewalld.service
+```
+
+状態を確認するとhttpとhttpsが追加されていることが分かります。<br>
+```
+[root@localhost ~]# firewall-cmd --list-services --zone=public
+dhcpv6-client http https ssh
+```
