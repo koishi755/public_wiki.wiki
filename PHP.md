@@ -144,5 +144,18 @@ var_dump($array);
 echo '</pre>';
 ```
 
+<br>
+
+複数行の配列
+```
+$array_color = [
+    ['赤', '青', '黄'],
+    ['緑', '紫']
+];
+echo '<pre>';
+var_dump($array_color);
+echo '</pre>';
+```
+
 
 
