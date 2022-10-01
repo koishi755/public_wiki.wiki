@@ -14,11 +14,13 @@ wget https://dev.mysql.com/get/mysql80-community-release-el7-7.noarch.rpm
 ```
 yum localinstall mysql-community-release-el7-{version-number}.noarch.rpm
 ```
+<br>
 
 実際のコマンド
 ```
 yum localinstall mysql80-community-release-el7-7.noarch.rpm
 ```
+<br>
 
 リポジトリが追加されたことを確認します。
 ```
