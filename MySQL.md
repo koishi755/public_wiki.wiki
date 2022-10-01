@@ -94,6 +94,14 @@ mv _pma /var/www/web1/
 ```
 <br>
 
+_pmaの所有者を変更
+```
+cd /var/www/web1/
+chown -R apache _pma
+```
+<br>
+
+
 Apacheの設定ファイルのVirtualHostを以下のように変更。Require ipには接続を許可するIPアドレスを記載します。<br>
 
 ```
