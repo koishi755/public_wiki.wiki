@@ -17,17 +17,20 @@ systemctl start httpd
 ```
 systemctl status httpd
 ```
+<br>
 
 　停止<br>
 
 ```
 systemctl stop httpd
 ```
+<br>
 
 　自動起動の設定
 ```
 systemctl enable httpd.service
 ```
+<br>
 
 # 3. Firewalld
 
@@ -35,12 +38,14 @@ systemctl enable httpd.service
 ```
 firewall-cmd --list-services --zone=public
 ```
+<br>
 
 　実行結果<br>
 ```
 [root@localhost ~]# firewall-cmd --list-services --zone=public
 dhcpv6-client ssh
 ```
+<br>
 
  httpとhttpsのサービスの追加<br>
 ```
@@ -50,11 +55,13 @@ firewall-cmd --add-service=http --zone=public --permanent
 ```
 firewall-cmd --add-service=https --zone=public --permanent
 ```
+<br>
 
 fiewwalldの再起動
 ```
 systemctl restart firewalld.service
 ```
+<br>
 
 状態を確認するとhttpとhttpsが追加されていることが分かります。<br>
 ```
@@ -64,6 +71,7 @@ dhcpv6-client http https ssh
 
 # 4. SELinux
 
+　以下の３つコマンドを実行し、状態を確認します。初期状態ではoffになっていると思います。
 ```
 getsebool -a | grep httpd_can_network_connect
 ```
