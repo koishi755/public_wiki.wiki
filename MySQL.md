@@ -64,11 +64,13 @@ MySQL インストールのセキュリティー設定
 ```
 mysql_secure_installation
 ```
+<br>
 
-
-
-
-
+MySQLへ接続
+```
+mysql -u root -p
+```
+<br>
 
 phpからの接続用ユーザーを作成
 ```
