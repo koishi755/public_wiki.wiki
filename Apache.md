@@ -122,10 +122,10 @@ cp -p /etc/httpd/conf/httpd.conf /etc/httpd/conf/httpd.conf_bk
 ```
 
 ## 5-1 ディレクティブ
+　httpd.confにはディレクティブと呼ばれるパラメータが記述されており、そのディレクティブに従ってApacheが設定されます。以下は主なディレクティブです。<br>
 
 
-
-　ドキュメントルートの確認
+### ドキュメントルート
 ```
 grep ^DocumentRoot /etc/httpd/conf/httpd.conf
 ```
