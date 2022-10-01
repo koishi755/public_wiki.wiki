@@ -61,3 +61,19 @@ systemctl restart firewalld.service
 [root@localhost ~]# firewall-cmd --list-services --zone=public
 dhcpv6-client http https ssh
 ```
+
+# 4. SELinux
+
+```
+getsebool -a | grep httpd_can_network_connect
+```
+
+```
+getsebool -a | grep httpd_dbus_avahi
+```
+
+```
+getsebool -a | grep httpd_tty_comm
+```
+
+
