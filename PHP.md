@@ -1,5 +1,9 @@
 # 01 PHPのインストール
 
+[Apache](https://github.com/koishi755/public_wiki/wiki/Apache)を参照して、まずはWebサーバーを構築しましょう。それが完了したらPHPのインストールに進みます。<br>
+
+<br>
+
 PHPがインストールされているか確認
 ```
 rpm -qa | grep php
