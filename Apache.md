@@ -242,13 +242,13 @@ cat /var/www/web2/index.html
 ```
 
 
-　以下のコマンドを実行すると返ってくる結果が違うことが分かります。<br>
+　ブラウザで開く際、web1とweb2で結果が違うことを確認することができます。<br>
 
 ```
-curl web1
+http://web1
 ```
 
 ```
-curl web2
+http://web2
 ```
 
