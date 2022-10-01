@@ -60,6 +60,7 @@ grep root /var/log/mysqld.log
 
 <br>
 
+MySQL インストールのセキュリティー設定
 ```
 mysql_secure_installation
 ```
