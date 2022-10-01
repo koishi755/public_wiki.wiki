@@ -116,6 +116,10 @@ getsebool -a | grep ' --> on' | grep ^httpd_
 * /etc/httpd/conf.d 以下の拡張子が.confのファイル
 * /etc/httpd/conf.modules.d 以下の拡張子が.confのファイル
 
+　設定を変更する前に設定ファイルのバックアップを取得します。
+```
+cp -p /etc/httpd/conf/httpd.conf /etc/httpd/conf/httpd.conf_bk
+```
 
 
 
