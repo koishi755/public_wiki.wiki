@@ -31,6 +31,13 @@ systemctl stop httpd
 firewall-cmd --list-services --zone=public
 ```
 
+　実行結果<br>
+```
+[root@localhost ~]# firewall-cmd --list-services --zone=public
+dhcpv6-client ssh
+```
+
+ httpとhttpsのサービスの追加<br>
 ```
 firewall-cmd --add-service=http --zone=public --permanent
 ```
