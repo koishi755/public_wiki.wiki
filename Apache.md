@@ -111,6 +111,13 @@ getsebool -a | grep ' --> on' | grep ^httpd_
 ```
 
 
+# 5. 設定ファイル
+/etc/httpd/conf/httpd.conf　
+/etc/httpd/conf.d 以下の拡張子が.confのファイル
+/etc/httpd/conf.modules.d 以下の拡張子が.confのファイル
+
+
+
 
 
 
