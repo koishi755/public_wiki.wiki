@@ -87,6 +87,12 @@ GRANT ALL ON *.* TO 'testUser'@'%';
 ALTER USER 'testUser'@'%'  IDENTIFIED WITH mysql_native_password BY 'Test123-';
 ```
 
+firewalld の設定
+```
+firewall-cmd --add-service=mysql --zone=public --permanent
+firewall-cmd --list-services --zone=public --permanent
+firewall-cmd --reload
+```
 
 
 
