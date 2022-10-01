@@ -121,17 +121,25 @@ SElinuxの無効化<br>
 ```
 setenforce 0
 ```
+<br>
 
 php-mysqli インストール
 ```
 yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php-mysqli
 ```
+<br>
 
 httpdの再起動
 ```
 systemctl restart httpd
 ```
+<br>
 
+ブラウザからアクセス
+```
+http://172.16.0.13/_pma/
+```
+<br>
 
 ```
 cd /var/www/web1/_pma
