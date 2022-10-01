@@ -1,10 +1,10 @@
-1. Apacheのインストール<br>
+# 1. Apacheのインストール<br>
 
 ```
 yum install httpd
 ```
 
-2. Apacheの起動
+# 2. Apacheの起動
 
 　起動<br>
 
@@ -24,3 +24,8 @@ systemctl status httpd
 systemctl stop httpd
 ```
 
+# 3. Firewalld
+
+```
+firewall-cmd --list-all
+```
