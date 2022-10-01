@@ -39,6 +39,7 @@ MySQL のインストール
 yum install mysql-community-server
 ```
 
+MySQLの起動
 ```
 systemctl start mysqld
 ```
@@ -46,5 +47,7 @@ systemctl start mysqld
 ```
 service mysqld start
 ```
+
+
 
 
