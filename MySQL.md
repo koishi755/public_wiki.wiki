@@ -157,6 +157,29 @@ cd /var/www/web1/_pma
 cp -p config.sample.inc.php config.inc.php
 ```
 
+```
+vim /var/www/web1/_pma/config.inc.php
+```
+
+```
+/* Server parameters */
+$cfg['Servers'][$i]['host'] = '172.16.0.14';
+```
+
+
+
+phpからの接続用ユーザーを作成
+```
+CREATE USER testUser IDENTIFIED BY 'Test123-';
+```
+
+```
+GRANT ALL ON *.* TO 'testUser'@'%';
+```
+
+```
+ALTER USER 'testUser'@'%'  IDENTIFIED WITH mysql_native_password BY 'Test123-';
+```
 
 
 
