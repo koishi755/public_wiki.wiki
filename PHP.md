@@ -77,3 +77,23 @@ echo('test');
 
 ?>
 ```
+
+htmlの中にPHPを記載することができます。<body></body>の間にPHPを記載します。<br>
+
+```
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>htmlテストページ</title>
+  </head>
+
+  <body>
+    ここはHTMLで書いた文です。
+    <?php 
+    
+        echo('ここはPHPで書いた文です。')
+
+    ?>  
+  </body>
+</html>
+```
