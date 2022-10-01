@@ -6,3 +6,7 @@
 
 ダウンロードした「VSCodeUserSetup-x64-1.71.2.exe」を起動します。
 
+
+Remote Developmentをインストールします。<br>
+![01](https://github.com/koishi755/public_wiki/blob/main/Visual%20Studio%20Code/01.png)
+
