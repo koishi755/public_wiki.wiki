@@ -48,6 +48,13 @@ systemctl start mysqld
 service mysqld start
 ```
 
+<br>
+
+初期画面パスワード確認
+```
+grep root /var/log/mysqld.log
+```
+
 
 
 
