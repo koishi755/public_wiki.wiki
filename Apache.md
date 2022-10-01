@@ -140,6 +140,14 @@ grep ^DocumentRoot /etc/httpd/conf/httpd.conf
 DocumentRoot "/var/www/web1"
 ```
 
+<br>
+
+　設定したディレクトリがなかったら作成します。<br>
+```
+mkdir /var/www/web1
+```
+
+
 
 
 
