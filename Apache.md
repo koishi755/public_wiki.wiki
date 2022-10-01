@@ -48,6 +48,7 @@ dhcpv6-client ssh
 <br>
 
  httpとhttpsのサービスの追加<br>
+
 ```
 firewall-cmd --add-service=http --zone=public --permanent
 ```
@@ -57,13 +58,14 @@ firewall-cmd --add-service=https --zone=public --permanent
 ```
 <br>
 
-fiewwalldの再起動
+　fiewwalldの再起動
+
 ```
 systemctl restart firewalld.service
 ```
 <br>
 
-状態を確認するとhttpとhttpsが追加されていることが分かります。<br>
+　状態を確認するとhttpとhttpsが追加されていることが分かります。<br>
 ```
 [root@localhost ~]# firewall-cmd --list-services --zone=public
 dhcpv6-client http https ssh
@@ -83,5 +85,33 @@ getsebool -a | grep httpd_dbus_avahi
 ```
 getsebool -a | grep httpd_tty_comm
 ```
+
+<br>
+
+　以下のコマンドを実行し、onの状態にします。
+
+```
+setsebool -P httpd_can_network_connect on
+```
+
+```
+setsebool -P httpd_dbus_avahi on
+```
+
+```
+setsebool -P httpd_tty_comm on
+```
+
+<br>
+
+　状態がonになったことを確認します。
+
+```
+getsebool -a | grep ' --> on' | grep ^httpd_
+```
+
+
+
+
 
 
