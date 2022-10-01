@@ -117,10 +117,20 @@ vim /etc/httpd/conf/httpd.conf
 </VirtualHost>
 ```
 
+SElinuxの無効化<br>
+```
+setenforce 0
+```
 
+php-mysqli インストール
+```
+yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php-mysqli
+```
 
-
-
+httpdの再起動
+```
+systemctl restart httpd
+```
 
 
 ```
@@ -132,7 +142,7 @@ cp -p config.sample.inc.php config.inc.php
 ```
 
 
-setenforce 0
+
 
 
 
