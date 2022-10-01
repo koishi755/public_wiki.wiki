@@ -125,11 +125,20 @@ cp -p /etc/httpd/conf/httpd.conf /etc/httpd/conf/httpd.conf_bk
 　httpd.confにはディレクティブと呼ばれるパラメータが記述されており、そのディレクティブに従ってApacheが設定されます。以下は主なディレクティブです。<br>
 
 
-### ドキュメントルート
+### DocumentRoot
+
+　このディレクティブは、httpd がファイルを提供するディレクトリを設定します。<br>
 ```
 grep ^DocumentRoot /etc/httpd/conf/httpd.conf
 ```
+<br>
 
+
+　以下のように/var/www/web1に変更しました。
+```
+[root@localhost www]# grep ^DocumentRoot /etc/httpd/conf/httpd.conf
+DocumentRoot "/var/www/web1"
+```
 
 
 
