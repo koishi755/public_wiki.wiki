@@ -160,5 +160,15 @@ echo '</pre>';
 echo $array_color[1][0];
 ```
 
+# 05 連想配列
+```
+$player_array = [
+    'name' => 'Rojer',
+    'grand slam title' => 20,
+    'job' => 'tennis'
+];
 
+// 連想配列を取り出すにはキーを指定する
+echo $player_array['name'];
+```
 
