@@ -155,6 +155,9 @@ $array_color = [
 echo '<pre>';
 var_dump($array_color);
 echo '</pre>';
+
+//　配列の中を取り出すに以下のように記載
+echo $array_color[1][0];
 ```
 
 
