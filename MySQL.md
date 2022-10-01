@@ -10,6 +10,15 @@ wget https://dev.mysql.com/get/mysql80-community-release-el7-7.noarch.rpm
 ```
 <br>
 
+リポジトリの追加
+```
+yum localinstall mysql-community-release-el7-{version-number}.noarch.rpm
+```
+
+実際のコマンド
+```
+yum localinstall mysql-community-release-el7-7.noarch.rpm
+```
 
 リポジトリが追加されたことを確認します。
 ```
@@ -20,13 +29,22 @@ cd /etc/yum.repos.d/
 ls | grep mysql-community
 ```
 
-インストールコマンドの書式<br>
+```
+yum repolist enabled | grep "mysql.*-community.*"
+```
+<br>
+
+MySQL のインストール
+```
+yum install mysql-community-server
+```
 
 ```
-yum localinstall mysql-community-release-el7-{version-number}.noarch.rpm
+systemctl start mysqld
 ```
 
-実際のコマンド
 ```
-yum localinstall mysql-community-release-el7-7.noarch.rpm
+service mysqld start
 ```
+
+
