@@ -172,3 +172,19 @@ $player_array = [
 echo $player_array['name'];
 ```
 
+
+```
+$player_array = [
+    'Rojer' => [
+        'grand slam title' => 20,
+        'job' => 'tennis'
+    ],
+    'Rafa' => [
+        'grand slam title' => 22,
+        'job' => 'tennis'               
+    ]
+];
+
+// 連想配列を取り出すにはキーを指定する
+echo $player_array['Rojer']['grand slam title'];
+```
