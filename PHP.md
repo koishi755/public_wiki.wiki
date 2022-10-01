@@ -1,12 +1,56 @@
+# 01 PHPのインストール
 
-
-
+PHPがインストールされているか確認
+```
 rpm -qa | grep php
+```
 
+<br>
 
+epelリポジトリの追加
+```
 yum -y install epel-release
+```
 
+remiリポジトリの追加
+```
 yum -y install http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
+```
+
+<br>
+
+リポジトリが追加されると、/etc/yum.repos.d/配下にリポジトリの情報が作成されます。
+
+```
+[root@localhost ~]# ls -l /etc/yum.repos.d/
+合計 88
+-rw-r--r--. 1 root root 1664  9月  5  2019 CentOS-Base.repo
+-rw-r--r--. 1 root root 1309  9月  5  2019 CentOS-CR.repo
+-rw-r--r--. 1 root root  649  9月  5  2019 CentOS-Debuginfo.repo
+-rw-r--r--. 1 root root  630  9月  5  2019 CentOS-Media.repo
+-rw-r--r--. 1 root root 1331  9月  5  2019 CentOS-Sources.repo
+-rw-r--r--. 1 root root 6639  9月  5  2019 CentOS-Vault.repo
+-rw-r--r--. 1 root root  314  9月  5  2019 CentOS-fasttrack.repo
+-rw-r--r--. 1 root root 1050 10月  3  2017 epel-testing.repo
+-rw-r--r--. 1 root root  951 10月  3  2017 epel.repo
+-rw-r--r--. 1 root root  855  9月  2 18:05 remi-modular.repo
+-rw-r--r--. 1 root root  456  9月  2 18:05 remi-php54.repo
+-rw-r--r--. 1 root root 1314  9月  2 18:05 remi-php70.repo
+-rw-r--r--. 1 root root 1314  9月  2 18:05 remi-php71.repo
+-rw-r--r--. 1 root root 1314  9月  2 18:05 remi-php72.repo
+-rw-r--r--. 1 root root 1314  9月  2 18:05 remi-php73.repo
+-rw-r--r--. 1 root root 1314  9月  2 18:05 remi-php74.repo
+-rw-r--r--. 1 root root 1314  9月  2 18:05 remi-php80.repo
+-rw-r--r--. 1 root root 1314  9月  2 18:05 remi-php81.repo
+-rw-r--r--. 1 root root 1314  9月  2 18:05 remi-php82.repo
+-rw-r--r--. 1 root root  750  9月  2 18:05 remi-safe.repo
+-rw-r--r--. 1 root root 2605  9月  2 18:05 remi.repo
+```
 
 
-yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php72 php
+PHP 8.1.XXのインストール
+```
+yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php
+```
+
+
