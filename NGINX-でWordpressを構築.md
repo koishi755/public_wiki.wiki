@@ -110,6 +110,9 @@ vim /etc/php.ini
 date.timezone = Asia/Tokyo
 ```
 
+<br>
+
+
 以下のリンクを参照<br>
 [php.ini](https://github.com/koishi755/public_wiki/blob/main/wordpress/php.ini)
 
@@ -128,25 +131,44 @@ listen.owner = nginx
 listen.group = nginx
 ```
 
+<br>
+
 詳細は以下を確認してください。<br>
 [www.conf](https://github.com/koishi755/public_wiki/blob/main/wordpress/www.conf)
 
+## php-fpmの起動
 
+php-fpm所有者変更
 ```
 chown nginx /var/log/php-fpm/
 ```
 
+<br>
+
+php-fpmの起動
 ```
 systemctl start php-fpm
 systemctl enable php-fpm
 ```
 
+<br>
+
+## PHPのテスト
+
+テスト用ディレクトリ作成
 ```
 mkdir /var/www/php
 ```
+
+<br>
+
+　NginxにPHPの設定ファイルを作成
 ```
 vim /etc/nginx/conf.d/php.conf
 ```
+<br>
+
+　以下のように記載します
 ```
 server {
     listen       80;
@@ -162,10 +184,18 @@ server {
 }
 ```
 
+<br>
+
+
+　PHP用のディレクトリの権限変更
+
 ```
 cd /var/www
 chmod 755 -R php/
 ```
+
+<br>
+
 
 
 ```
