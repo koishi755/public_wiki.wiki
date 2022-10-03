@@ -41,10 +41,12 @@ yum info nginx
 ```
 <br>
 
-Nginxのインストール
+　Nginxのインストール
 ```
 yum install nginx
 ```
+
+<br>
 
 Nginxの起動等
 ```
@@ -63,7 +65,9 @@ systemctl restart firewalld.service
 <br>
 
 
-# PHPのインストール
+# PHP
+
+## インストール
 
 PHPがインストールされているか確認
 ```
@@ -87,6 +91,9 @@ PHPのインストール
 yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php-fpm php-mysql php-mbstring php-pear php-gd
 ```
 
+<br>
+
+## 設定ファイルの変更
 
 date.timezone = Asia/Tokyoを変更
 
@@ -100,6 +107,9 @@ vim /etc/php.ini
 ;date.timezone =
 date.timezone = Asia/Tokyo
 ```
+
+以下のリンクを参照<br>
+[php.ini](https://github.com/koishi755/public_wiki/blob/main/wordpress/php.ini)
 
 
 ```
