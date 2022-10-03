@@ -13,6 +13,7 @@ vim /etc/yum.repos.d/nginx.repo
 <br>
 　
 以下のように設定します。
+
 ```
 [nginx-stable]
 name=nginx stable repo
