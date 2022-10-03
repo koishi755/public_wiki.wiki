@@ -44,3 +44,7 @@ firewall-cmd --add-service=http --zone=public --permanent
 firewall-cmd --add-service=https --zone=public --permanent
 systemctl restart firewalld.service
 ```
+
+```
+yum install -y php-fpm php-mysql php-mbstring php-pear php-gd
+```
