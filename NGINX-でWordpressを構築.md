@@ -276,6 +276,10 @@ vim /etc/nginx/conf.d/wordpress.conf
 http://172.16.0.16/wp-admin
 ```
 
+![01_wp](https://github.com/koishi755/public_wiki/blob/main/wordpress/01_wp.png)
+
+
+
 # MySQLの設定
 
 　Wordpress用のDBを作成
@@ -305,6 +309,13 @@ GRANT ALL ON wordpress.* TO 'wordpress_root'@'%';
 ALTER USER 'wordpress_root'@'%' IDENTIFIED WITH mysql_native_password BY 'Test123-';
 ```
 
+## データベースに接続
 
+管理画面から設定していきます。<br>
+![01_wp](https://github.com/koishi755/public_wiki/blob/main/wordpress/01_wp.png)
+![01_wp](https://github.com/koishi755/public_wiki/blob/main/wordpress/02_wp.png)
+![01_wp](https://github.com/koishi755/public_wiki/blob/main/wordpress/03_wp.png)
+![01_wp](https://github.com/koishi755/public_wiki/blob/main/wordpress/04_wp.png)
+![01_wp](https://github.com/koishi755/public_wiki/blob/main/wordpress/05_wp.png)
 
 
