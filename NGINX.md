@@ -73,6 +73,25 @@ vim /etc/php-fpm.d/www.conf
 user = nginx
 ; RPM: Keep a group allowed to write in log dir.
 group = nginx
+
+; The address on which to accept FastCGI requests.
+; Valid syntaxes are:
+;   'ip.add.re.ss:port'    - to listen on a TCP socket to a specific IPv4 address on
+;                            a specific port;
+;   '[ip:6:addr:ess]:port' - to listen on a TCP socket to a specific IPv6 address on
+;                            a specific port;
+;   'port'                 - to listen on a TCP socket to all addresses
+;                            (IPv6 and IPv4-mapped) on a specific port;
+;   '/path/to/unix/socket' - to listen on a unix socket.
+; Note: This value is mandatory.
+listen = /run/php-fpm/www.sock
+
+
+;listen.owner = nobody
+;listen.group = nobody
+;listen.mode = 0660
+listen.owner = nginx
+listen.group = nginx
 ```
 
 ```
