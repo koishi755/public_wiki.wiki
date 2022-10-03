@@ -73,3 +73,12 @@ user = nginx
 group = nginx
 ```
 
+```
+chown nginx /var/log/php-fpm/
+```
+
+```
+systemctl start php-fpm
+systemctl enable php-fpm
+```
+
