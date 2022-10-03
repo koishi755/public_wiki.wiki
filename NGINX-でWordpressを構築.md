@@ -242,6 +242,8 @@ curl -O https://ja.wordpress.org/latest-ja.tar.gz
 tar -xzvf latest-ja.tar.gz
 ```
 
+## 各種設定
+
 <br>
 
 　所有者の変更
@@ -268,24 +270,37 @@ vim /etc/nginx/conf.d/wordpress.conf
 
 <br>
 
-
+以下のようにブラウザから管理画面が見えればOK
 
 ```
 http://172.16.0.16/wp-admin
 ```
 
+# MySQLの設定
 
+　Wordpress用のDBを作成
 ```
 CREATE DATABASE wordpress;
 ```
+
+<br>
+
+　ユーザーの作成
 ```
 CREATE USER wordpress_root IDENTIFIED BY 'Test123-';
 ```
 
+<br>
+
+　権限変更
 ```
 GRANT ALL ON wordpress.* TO 'wordpress_root'@'%';
 ```
 
+<br>
+
+
+　ユーザーのパスワードのタイプを変更
 ```
 ALTER USER 'wordpress_root'@'%' IDENTIFIED WITH mysql_native_password BY 'Test123-';
 ```
