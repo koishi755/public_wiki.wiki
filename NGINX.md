@@ -139,3 +139,16 @@ curl -O https://ja.wordpress.org/latest-ja.tar.gz
 ```
 tar -xzvf latest-ja.tar.gz
 ```
+```
+chown -R nginx:nginx /var/www/wordpress
+mv /etc/nginx/conf.d/php.conf /etc/nginx/conf.d/php.conf_bk
+```
+```
+vim /etc/nginx/conf.d/wordpress.conf
+```
+
+
+
+
+
+
