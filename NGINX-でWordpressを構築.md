@@ -1,11 +1,18 @@
+# Nginxをインストール
+
+　yum-utilsをインストール
 ```
 yum install yum-utils
 ```
+<br>
 
+　リポジトリの追加
 ```
 vim /etc/yum.repos.d/nginx.repo
 ```
-
+<br>
+　
+以下のように設定します。
 ```
 [nginx-stable]
 name=nginx stable repo
@@ -23,31 +30,60 @@ enabled=0
 gpgkey=https://nginx.org/keys/nginx_signing.key
 module_hotfixes=true
 ```
+<br>
 
+　Nginxが検索できるか確認
 ```
 yum info nginx
 ```
+<br>
 
-
+Nginxのインストール
 ```
 yum install nginx
 ```
 
+Nginxの起動等
 ```
-systemctl start nginx
 systemctl enable nginx
+systemctl start nginx
 systemctl status nginx
 ```
+<br>
 
+firewalldの追加
 ```
 firewall-cmd --add-service=http --zone=public --permanent
 firewall-cmd --add-service=https --zone=public --permanent
 systemctl restart firewalld.service
 ```
+<br>
 
+
+# PHPのインストール
+
+PHPがインストールされているか確認
+```
+rpm -qa | grep php
+```
+
+<br>
+
+epelリポジトリの追加
+```
+yum -y install epel-release
+```
+
+remiリポジトリの追加
+```
+yum -y install http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
+```
+
+PHPのインストール
 ```
 yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php-fpm php-mysql php-mbstring php-pear php-gd
 ```
+
 
 date.timezone = Asia/Tokyoを変更
 
