@@ -147,8 +147,9 @@ mv /etc/nginx/conf.d/php.conf /etc/nginx/conf.d/php.conf_bk
 vim /etc/nginx/conf.d/wordpress.conf
 ```
 
-
-
+```
+http://172.16.0.16/wp-admin
+```
 
 
 
