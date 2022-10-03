@@ -30,9 +30,11 @@ enabled=0
 gpgkey=https://nginx.org/keys/nginx_signing.key
 module_hotfixes=true
 ```
+
 <br>
 
 　Nginxが検索できるか確認
+
 ```
 yum info nginx
 ```
