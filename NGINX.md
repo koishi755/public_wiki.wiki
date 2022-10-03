@@ -46,7 +46,7 @@ systemctl restart firewalld.service
 ```
 
 ```
-yum install -y php-fpm php-mysql php-mbstring php-pear php-gd
+yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php-fpm php-mysql php-mbstring php-pear php-gd
 ```
 
 date.timezone = Asia/Tokyoを変更
