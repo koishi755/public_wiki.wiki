@@ -186,8 +186,9 @@ server {
 
 <br>
 
+　PHPテスト用のプログラム作成
 ```
-/var/www/php/index.php
+vim /var/www/php/index.php
 ```
 
 ```
@@ -218,24 +219,56 @@ chmod 755 -R php/
 
 <br>
 
+# Wordpress
 
+## インストール
 
+　作業ディレクトリに移動
 ```
 cd /var/www
 ```
+
+<br>
+
+　ワードプレスをダウンロード
 ```
 curl -O https://ja.wordpress.org/latest-ja.tar.gz
 ```
+
+<br>
+
+　ダウンロードしたファイルを解凍
 ```
 tar -xzvf latest-ja.tar.gz
 ```
+
+<br>
+
+　所有者の変更
 ```
 chown -R nginx:nginx /var/www/wordpress
+```
+
+　PHPテスト用の設定ファイルを無効化
+```
 mv /etc/nginx/conf.d/php.conf /etc/nginx/conf.d/php.conf_bk
 ```
+
+<br>
+
+　wordpress用の設定ファイルを作成
 ```
 vim /etc/nginx/conf.d/wordpress.conf
 ```
+
+<br>
+
+詳細は以下のファイルを参照してください。<br>
+[wordpress.conf](https://github.com/koishi755/public_wiki/blob/main/wordpress/wordpress.conf)
+
+<br>
+
+
 
 ```
 http://172.16.0.16/wp-admin
