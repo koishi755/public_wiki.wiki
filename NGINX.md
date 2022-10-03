@@ -58,5 +58,18 @@ vim /etc/php.ini
 ; http://php.net/date.timezone
 ;date.timezone =
 date.timezone = Asia/Tokyo
+```
 
+
+```
+vim /etc/php-fpm.d/www.conf
+```
+
+
+```
+; RPM: apache Choosed to be able to access some dir as httpd
+user = nginx
+; RPM: Keep a group allowed to write in log dir.
+group = nginx
+```
 
