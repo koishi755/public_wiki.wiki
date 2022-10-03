@@ -48,3 +48,15 @@ systemctl restart firewalld.service
 ```
 yum install -y php-fpm php-mysql php-mbstring php-pear php-gd
 ```
+
+date.timezone = Asia/Tokyoを変更
+```
+vim /etc/php.ini
+```
+[Date]
+; Defines the default timezone used by the date functions
+; http://php.net/date.timezone
+;date.timezone =
+date.timezone = Asia/Tokyo
+
+
