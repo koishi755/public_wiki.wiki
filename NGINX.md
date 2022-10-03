@@ -21,6 +21,7 @@ baseurl=http://nginx.org/packages/mainline/centos/$releasever/$basearch/
 gpgcheck=1
 enabled=0
 gpgkey=https://nginx.org/keys/nginx_signing.key
+module_hotfixes=true
 ```
 
 ```
@@ -32,4 +33,8 @@ yum info nginx
 yum install nginx
 ```
 
-module_hotfixes=true
+```
+systemctl start nginx
+systemctl enable nginx
+systemctl status nginx
+```
