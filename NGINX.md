@@ -112,14 +112,13 @@ vim /etc/nginx/conf.d/php.conf
 ```
 server {
     listen       80;
-    server_name  web;
     root   /var/www/php;
-    index  index.html index.htm index.php;
+    index  index.html index.php;
 
     location ~ \.php$ {
-        try_files      $uri =404;
-        fastcgi_pass   127.0.0.1:9000;
-        fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_pass    unix:/run/php-fpm/www.sock;
+        fastcgi_index  index.php;
+        fastcgi_param  SCRIPT_FILENAME  $document_root/$fastcgi_script_name;
         include        fastcgi_params;
     }
 }
