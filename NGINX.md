@@ -152,15 +152,20 @@ http://172.16.0.16/wp-admin
 ```
 
 
-
+```
 CREATE DATABASE wordpress;
-
+```
+```
 CREATE USER wordpress_root IDENTIFIED BY 'Test123-';
+```
 
+```
 GRANT ALL ON wordpress.* TO 'wordpress_root'@'%';
+```
 
+```
 ALTER USER 'wordpress_root'@'%' IDENTIFIED WITH mysql_native_password BY 'Test123-';
-
+```
 
 
 
