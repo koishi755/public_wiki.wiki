@@ -129,3 +129,13 @@ cd /var/www
 chmod 755 -R php/
 ```
 
+
+```
+cd /var/www
+```
+```
+curl -O https://ja.wordpress.org/latest-ja.tar.gz
+```
+```
+tar -xzvf latest-ja.tar.gz
+```
