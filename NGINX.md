@@ -105,3 +105,9 @@ server {
     }
 }
 ```
+
+```
+cd /var/www
+chmod 755 -R php/
+```
+
