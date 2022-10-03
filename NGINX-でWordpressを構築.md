@@ -1,4 +1,5 @@
-# Nginxをインストール
+# Nginx
+## インストール
 
 　yum-utilsをインストール
 ```
@@ -56,7 +57,8 @@ systemctl status nginx
 ```
 <br>
 
-firewalldの追加
+## firewalld
+
 ```
 firewall-cmd --add-service=http --zone=public --permanent
 firewall-cmd --add-service=https --zone=public --permanent
@@ -119,7 +121,7 @@ vim /etc/php-fpm.d/www.conf
 
 ```
 ; RPM: apache Choosed to be able to access some dir as httpd
-user = nginx
+**user = nginx**
 ; RPM: Keep a group allowed to write in log dir.
 group = nginx
 
