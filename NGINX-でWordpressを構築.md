@@ -186,6 +186,28 @@ server {
 
 <br>
 
+```
+/var/www/php/index.php
+```
+
+```
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>htmlテストページ</title>
+  </head>
+
+  <body>
+    ここはHTMLで書いた文です。
+    <?php
+
+        echo('ここはPHPで書いた文です。')
+
+    ?>
+  </body>
+</html>
+```
+
 
 　PHP用のディレクトリの権限変更
 
