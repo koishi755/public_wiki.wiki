@@ -38,3 +38,9 @@ systemctl start nginx
 systemctl enable nginx
 systemctl status nginx
 ```
+
+```
+firewall-cmd --add-service=http --zone=public --permanent
+firewall-cmd --add-service=https --zone=public --permanent
+systemctl restart firewalld.service
+```
