@@ -250,7 +250,8 @@ setenforce 0
 
 
 # Composer
-
+　
+　LaravelはComposerを使用してインストールします。なのでまずはComposerをインストールします。<br>
 [Composer](https://getcomposer.org/)
 
 ```
@@ -274,6 +275,9 @@ php -r "unlink('composer-setup.php');"
 mv composer.phar /usr/local/bin/composer
 ```
 
+## 名前空間
+　composerを使って名前空間テスト用プログラムを作成します。早くLaravelをインストールしたいという方は飛ばしてください。<br><br>
+　テスト用のディレクトリを作成します。
 ```
 mkdir -p /var/www/composer_test
 cd /var/www/composer_test
@@ -416,7 +420,7 @@ cd /var/www/laravel ; chown -R nginx:nginx laravel-project/
 
 <br>
 
-　laravel用のnginxのconfを設定します。
+　laravel用のnginxのconfを設定します。nginxの設定が完了したら、サーバーIPアドレスにブラウザからアクセスするとLaravelの初期画面が表示されます。
 ```
 vim /etc/nginx/conf.d/laravel.conf
 ```
