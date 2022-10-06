@@ -52,7 +52,13 @@ yum install nginx
 Nginxの起動等
 ```
 systemctl enable nginx
+```
+
+```
 systemctl start nginx
+```
+
+```
 systemctl status nginx
 ```
 <br>
@@ -61,7 +67,13 @@ systemctl status nginx
 
 ```
 firewall-cmd --add-service=http --zone=public --permanent
+```
+
+```
 firewall-cmd --add-service=https --zone=public --permanent
+```
+
+```
 systemctl restart firewalld.service
 ```
 <br>
@@ -148,6 +160,9 @@ chown nginx /var/log/php-fpm/
 php-fpmの起動
 ```
 systemctl start php-fpm
+```
+
+```
 systemctl enable php-fpm
 ```
 
@@ -155,7 +170,7 @@ systemctl enable php-fpm
 
 ## PHPのテスト
 
-テスト用ディレクトリ作成
+　テスト用ディレクトリ作成
 ```
 mkdir /var/www/php
 ```
@@ -232,3 +247,15 @@ setenforce 0
 ```
 
 <br>
+
+
+# Composer
+
+```
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+```
+
+
+php -r "if (hash_file('sha384', 'composer-setup.php') === '55ce33d7678c5a611085589f1f3ddf8b3c52d662cd01d4ba75c0ee0459970c2200a51f492d557530c71c15d8dba01eae') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+
+php composer-setup.php
