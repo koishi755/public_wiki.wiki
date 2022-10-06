@@ -219,6 +219,20 @@ chmod 755 -R php/
 
 <br>
 
+ PHP用のディレクトリの所有者変更
+```
+chown -R nginx:nginx www/
+```
+
+<br>
+
+　SElinuxを無効化
+```
+setenforce 0
+```
+
+<br>
+
 # Wordpress
 
 ## インストール
