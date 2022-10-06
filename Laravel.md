@@ -349,5 +349,16 @@ class test_controller{
 ```
 
 ```
-vim /var/www/composer_test/app/index/php
+vim /var/www/composer_test/app/index.php
+```
+
+```
+<?php
+
+require_once __DIR__ . '/vendor/autoload.php';
+
+use App\Controllers\test_controller;
+
+$app = new test_controller;
+$app->run();
 ```
