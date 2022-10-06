@@ -288,6 +288,22 @@ composer init
 
 <br>
 
+　composer.jsonを以下のように編集します。<br>
+```
+/var/www/composer_test/composer.json
+```
+```
+{
+    "autoload": {
+        "psr-4": {
+            "App\\" : "app/"
+        }
+    }
+}
+```
+
+<br>
+
 ```
 mkdir -p /var/www/composer_test/app/Models
 ```
@@ -318,3 +334,20 @@ mkdir -p /var/www/composer_test/app/Controllers
 vim /var/www/composer_test/app/Controllers/test_controller.php
 ```
 
+```
+<?php
+namespace App\test_controller;
+
+use App\Models\test_model;
+
+class test_controller{
+    public function run(){
+        $model = new test_model;
+        echo $model->get_hello();
+    }
+}
+```
+
+```
+vim /var/www/composer_test/app/index/php
+```
