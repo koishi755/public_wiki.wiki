@@ -469,4 +469,13 @@ composer require barryvdh/laravel-debugbar:^3.7
 
 <br>
 
+　デバックバーを表示させるには.env内のAPP_DEBUGをtrueにします。
+```
+vim /var/www/laravel/laravel-project/.env
+```
+```
+APP_DEBUG=true
+```
+
+<br>
 
