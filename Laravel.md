@@ -201,6 +201,14 @@ server {
 
 <br>
 
+　default.confを読み込む必要がないので名前を変えておきます。
+```
+mv /etc/nginx/conf.d/default.conf /etc/nginx/conf.d/default.conf_bk
+```
+
+
+<br>
+
 　PHPテスト用のプログラム作成
 ```
 vim /var/www/php/index.php
