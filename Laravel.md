@@ -367,3 +367,12 @@ use App\Controllers\test_controller;
 $app = new test_controller;
 $app->run();
 ```
+
+
+# Laravel
+
+Laravel　インストール用のディレクトリを作成<br>
+
+```
+mkdir -p /var/www/laravel
+```
