@@ -273,3 +273,12 @@ php -r "unlink('composer-setup.php');"
 ```
 mv composer.phar /usr/local/bin/composer
 ```
+
+```
+mkdir -p /var/www/composer_test
+cd /var/www/composer_test
+```
+
+```
+composer init
+```
