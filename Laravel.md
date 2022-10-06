@@ -380,6 +380,14 @@ mkdir -p /var/www/laravel
 cd /var/www/laravel
 ```
 
+<br>
+
+
+以下のコマンドでLaravelをインストールします。コマンド内の「:^9」バージョン９を指定しています。<br>
 ```
-composer create-project laravel/laravel laravel-project --prefer-dist
+composer create-project laravel/laravel:^9 laravel-project --prefer-dist
 ```
+
+<br>
+
+
