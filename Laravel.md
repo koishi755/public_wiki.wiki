@@ -172,7 +172,7 @@ systemctl enable php-fpm
 
 　テスト用ディレクトリ作成
 ```
-mkdir /var/www/php
+mkdir -p /var/www/php
 ```
 
 <br>
