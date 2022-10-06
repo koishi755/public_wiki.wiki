@@ -444,3 +444,29 @@ server {
     }
 }
 ```
+
+　タイムゾーンと言語の設定
+```
+vim /var/www/laravel/laravel-project/config/app.php
+```
+
+　以下のように修正します。
+```
+'timezone' => 'Asia/Tokyo',
+'locale' => 'ja',
+```
+
+<br>
+
+　laravel-projectに配下で以下のコマンドを実行し、デバックバーをインストールします。<br>
+```
+cd /var/www/laravel/laravel-project
+```
+
+```
+composer require barryvdh/laravel-debugbar:^3.7
+```
+
+<br>
+
+
