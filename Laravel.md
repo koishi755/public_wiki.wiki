@@ -390,4 +390,26 @@ composer create-project laravel/laravel:^9 laravel-project --prefer-dist
 
 <br>
 
+　laravelの簡易サーバー起動
+```
+php artisan serve
+```
+
+<br>
+
+　以下のようにURLが表示されるので、ブラウザでアクセスします。
+```
+[root@localhost laravel-project]# php artisan serve
+
+   INFO  Server running on [http://127.0.0.1:8000].  
+```
+
+　laravelの初期画面がインストールOKです。
+![image](https://user-images.githubusercontent.com/46124641/194417280-59084de1-ca36-4eb6-86a2-bc02fd975dc1.png)
+
+<br>
+
+
+
+
 
