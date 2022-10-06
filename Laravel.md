@@ -304,11 +304,14 @@ composer init
 
 <br>
 
+　composer_test配下に「app」と「Models」ディレクトリを作成します。
 ```
 mkdir -p /var/www/composer_test/app/Models
 ```
+
+　test_model.phpを作成し、編集します。
 ```
-/var/www/composer_test/app/Models/test_model.php
+vim /var/www/composer_test/app/Models/test_model.php
 ```
 
 ```
@@ -325,11 +328,12 @@ class test_model
 ```
 
 
-
+　Controllersディレクトリを作成します。
 ```
 mkdir -p /var/www/composer_test/app/Controllers
 ```
 
+　test_controller.phpを作成し編集します。
 ```
 vim /var/www/composer_test/app/Controllers/test_controller.php
 ```
@@ -348,8 +352,9 @@ class test_controller{
 }
 ```
 
+　composer_test　配下にindex.phpを作成し編集します。
 ```
-vim /var/www/composer_test/app/index.php
+vim /var/www/composer_test/index.php
 ```
 
 ```
