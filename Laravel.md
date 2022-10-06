@@ -102,7 +102,7 @@ yum -y install http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
 
 PHPのインストール
 ```
-yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php-fpm php-cli php-xml php-mysql php-mbstring
+yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php-fpm php-cli php-xml php-mysql php-mbstring php-pdo
 ```
 
 <br>
