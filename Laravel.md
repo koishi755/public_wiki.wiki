@@ -288,3 +288,28 @@ composer init
 
 <br>
 
+```
+mkdir -p /var/www/composer_test/app/Models
+```
+```
+/var/www/composer_test/app/Models/test_model.php
+```
+
+```
+<?php
+namespace App\Models;
+
+class test_model
+{
+    private $text = 'Hello';
+    public function get_hello(){
+        return $this->text;
+    }
+}
+```
+
+
+
+```
+mkdir -p /var/www/composer_test/app/Controllers
+```
