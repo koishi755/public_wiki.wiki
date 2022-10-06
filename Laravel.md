@@ -283,4 +283,8 @@ cd /var/www/composer_test
 composer init
 ```
 
+「composer init」を実行したディレクトリ内に「composer.json」「src」「vendor」が作成されます。<br>
 ![image](https://user-images.githubusercontent.com/46124641/194402523-1cc4af9c-aebd-4fd8-a0e9-2ec41cb64a0d.png)
+
+<br>
+
