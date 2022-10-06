@@ -283,10 +283,4 @@ cd /var/www/composer_test
 composer init
 ```
 
-```
-[root@localhost composer_test]# ll
-合計 4
--rw-r--r--. 1 root root 228 10月  7 04:30 composer.json
-drwxr-xr-x. 2 root root   6 10月  7 04:30 src
-drwxr-xr-x. 3 root root  42 10月  7 04:30 vendor
-```
+![image](https://user-images.githubusercontent.com/46124641/194402523-1cc4af9c-aebd-4fd8-a0e9-2ec41cb64a0d.png)
