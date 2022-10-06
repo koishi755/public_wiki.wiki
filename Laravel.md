@@ -102,7 +102,7 @@ yum -y install http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
 
 PHPのインストール
 ```
-yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php-fpm php-cli
+yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php-fpm php-cli php-xml
 ```
 
 <br>
@@ -377,4 +377,9 @@ Laravel　インストール用のディレクトリを作成<br>
 
 ```
 mkdir -p /var/www/laravel
+cd /var/www/laravel
+```
+
+```
+composer create-project laravel/laravel laravel-project --prefer-dist
 ```
