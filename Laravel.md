@@ -254,6 +254,10 @@ chown -R nginx:nginx www/
 setenforce 0
 ```
 
+```
+systemctl restart nginx
+```
+
 <br>
 
 
