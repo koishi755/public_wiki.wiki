@@ -409,7 +409,34 @@ php artisan serve
 
 <br>
 
+　laravel-projectの所有者をnginxに変更します。
+```
+cd /var/www/laravel ; chown -R nginx:nginx laravel-project/
+```
 
+<br>
 
+　laravel用のnginxのconfを設定します。
+```
+vim /etc/nginx/conf.d/laravel.conf
+```
 
+```
+upstream php {
+    server unix:/run/php-fpm/www.sock;
+    #server 127.0.0.1:9000;
+}
 
+server {
+    listen       80;
+    root   /var/www/laravel/laravel-project/public;
+    index  index.html index.php;
+
+    location ~ \.php$ {
+        fastcgi_pass    unix:/run/php-fpm/www.sock;
+        fastcgi_index  index.php;
+        fastcgi_param  SCRIPT_FILENAME  $document_root/$fastcgi_script_name;
+        include        fastcgi_params;
+    }
+}
+```
