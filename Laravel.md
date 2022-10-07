@@ -745,10 +745,7 @@ Route::get('/tests/test', [TestController::class, 'index']);
 
 <br>
 
-
-　routes/web.phpが指定しているクラスを記載しますので「class TestController」と記載します。<br>
-　public function indexもweb.phpで指定しているindexメソッドです。<br>
-　return view('tests.test');はresources/views配下のtest/test.blade.phpを参照することを意味しています。<br>
+　次にapp/Http/Controllers/TestController.phpを編集します。（下図の右）Classにはweb.phpにも記載しているTestControllerとします。funcitonもweb.phpと同じindexと記載します。return view('tests.test');はresources/views配下のtest/test.blade.phpを参照することを意味しています。<br>
 ![image](https://github.com/koishi755/public_wiki/blob/main/laravel/02_web.php.png)
 
 <br>　
