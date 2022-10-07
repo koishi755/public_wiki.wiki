@@ -802,3 +802,22 @@ touch resources/views/tests/test.blade.php
 
 ![03_web](https://github.com/koishi755/public_wiki/blob/main/laravel/03_web.php.png)
 
+```
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use App\Models\Test;
+
+class TestController extends Controller
+{
+    public function index(){
+        $values = Test::all();
+
+        dd($values);
+
+        return view('tests/test');
+    }
+}
+```
