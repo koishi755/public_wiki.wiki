@@ -579,4 +579,19 @@ Viewは以下のディレクトリにあります。views配下の「welcome.bla
 /var/www/laravel/laravel-project/resources/views
 ```
 
+## Modelファイルの作成
+
+　以下のコマンドを実行するとModelファイルが作成されます。<br>
+```
+php artisan make:model Test
+```
+
+<br>
+
+　Modelファイルが作成されたか確認します。<br>
+```
+ls -l /var/www/laravel/laravel-project/app/Models/Test.php
+```
+
+<br>
 
