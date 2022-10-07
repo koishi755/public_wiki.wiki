@@ -595,3 +595,7 @@ ls -l /var/www/laravel/laravel-project/app/Models/Test.php
 
 <br>
 
+　以下のコマンドはcreate_test**s**_table
+```
+php artisan make:migration create_tests_table
+```
