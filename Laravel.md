@@ -621,3 +621,14 @@ $table->string('text');
 
 <br>
 
+　以下のコマンドでデータベースに反映します。<br>
+```
+php artisan migrate
+```
+```
+[root@localhost laravel-project]# php artisan migrate
+
+   INFO  Running migrations.
+
+  2022_10_07_150634_create_tests_table ................................................................................................... 77ms DONE
+```
