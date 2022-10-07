@@ -694,3 +694,22 @@ $test->save();
 App\Models\Test::all();
 ```
 ![image](https://user-images.githubusercontent.com/46124641/194483194-2a9a52aa-45ef-4b2a-a47d-9ea5bc5efe93.png)
+
+<br>
+
+## コントローラー
+　コントローラーを作成します。
+```
+php artisan make:controller TestController
+```
+
+<br>
+
+　以下のディレクトリにコントローラーが作成されています。
+```
+ls -l /var/www/laravel/laravel-project/app/Http/Controllers/
+```
+
+## ルーティング　→　コントローラー　→　ビューの流れを実装
+
+
