@@ -595,7 +595,18 @@ ls -l /var/www/laravel/laravel-project/app/Models/Test.php
 
 <br>
 
-　以下のコマンドはcreate_test**s**_table
+　以下のコマンドはcreate_test**s**_tableがtestの複数系になっていることに注目してください。このコマンドでは先程作成したModelファイルtestが対象ということを示しています。
 ```
 php artisan make:migration create_tests_table
 ```
+
+<br>
+
+以下のフォルダにマイグレーションファイルが作成されています。<br>
+```
+ls -l /var/www/laravel/laravel-project/database/migrations/
+```
+
+<br>
+
+
