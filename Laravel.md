@@ -741,20 +741,7 @@ Route::get('/', function () {
 });
 
 Route::get('/tests/test', [TestController::class, 'index']);
-<?php
-
-namespace App\Http\Controllers;
-
-use Illuminate\Http\Request;
-
-class TestController extends Controller
-{
-    public function index(){
-        return view('tests/test');
-    }
-}
-
-
+```
 
 <br>
 
@@ -766,7 +753,7 @@ class TestController extends Controller
 
 <br>　
 
-
+```
 <?php
 
 namespace App\Http\Controllers;
@@ -779,7 +766,7 @@ class TestController extends Controller
         return view('tests/test');
     }
 }
-
+```
 　
 　viewに記載したディレクトリとファイルを作成します。
 ```
