@@ -690,4 +690,7 @@ $test->text = "text-test";
 ```
 $test->save();
 ```
-![image](https://user-images.githubusercontent.com/46124641/194482517-dc7ef457-b670-4003-8b75-febee3e356df.png)
+```
+App\Models\Test::all();
+```
+![image](https://user-images.githubusercontent.com/46124641/194483194-2a9a52aa-45ef-4b2a-a47d-9ea5bc5efe93.png)
