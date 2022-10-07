@@ -667,3 +667,27 @@ DESCRIBE tests;
 +------------+-----------------+------+-----+---------+----------------+
 4 rows in set (0.00 sec)
 ```
+
+　今あるテーブルを一度削除して作成しなおす。
+```
+php artisan migrate:fresh
+```
+
+　
+## テーブルの操作
+### インサート
+
+　以下のコマンドで対話型でテーブルを操作することができます。
+```
+php artisan tinker
+```
+```
+$test = new App\Models\Test;
+```
+```
+$test->text = "text-test";
+```
+```
+$test->save();
+```
+![image](https://user-images.githubusercontent.com/46124641/194482517-dc7ef457-b670-4003-8b75-febee3e356df.png)
