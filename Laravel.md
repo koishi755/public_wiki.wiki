@@ -712,7 +712,11 @@ ls -l /var/www/laravel/laravel-project/app/Http/Controllers/
 
 ## ルーティング　→　コントローラー　→　ビューの流れを実装
 
+routes/web.phpを編集します。<br>
 
+
+1. 使用するコントローラーを指定
+1. tests/testのURLにアクセスすると、TestControllerのindexを呼び出します。
 ![01_web.php](https://github.com/koishi755/public_wiki/blob/main/laravel/01_web.php.png)
 
 
