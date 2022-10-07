@@ -632,3 +632,38 @@ php artisan migrate
 
   2022_10_07_150634_create_tests_table ................................................................................................... 77ms DONE
 ```
+
+```
+SHOW tables;
+```
+
+```
+mysql> SHOW tables;
++------------------------+
+| Tables_in_laravelDB    |
++------------------------+
+| failed_jobs            |
+| migrations             |
+| password_resets        |
+| personal_access_tokens |
+| tests                  |
+| users                  |
++------------------------+
+6 rows in set (0.01 sec)
+```
+
+```
+DESCRIBE tests;
+```
+
+```
++------------+-----------------+------+-----+---------+----------------+
+| Field      | Type            | Null | Key | Default | Extra          |
++------------+-----------------+------+-----+---------+----------------+
+| id         | bigint unsigned | NO   | PRI | NULL    | auto_increment |
+| text       | varchar(255)    | NO   |     | NULL    |                |
+| created_at | timestamp       | YES  |     | NULL    |                |
+| updated_at | timestamp       | YES  |     | NULL    |                |
++------------+-----------------+------+-----+---------+----------------+
+4 rows in set (0.00 sec)
+```
