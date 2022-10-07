@@ -609,4 +609,15 @@ ls -l /var/www/laravel/laravel-project/database/migrations/
 
 <br>
 
+　初期状態ですと以下のようになっています。<br>
+![image](https://user-images.githubusercontent.com/46124641/194480364-1b2bd8b3-05e5-440e-aa3f-2afae6d72ffd.png)
+
+<br>
+
+　今回は以下を追記します。<br>
+```
+$table->string('text');
+```
+
+<br>
 
