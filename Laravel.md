@@ -491,3 +491,15 @@ APP_DEBUG=true
 
 <br>
 
+
+```
+CREATE DATABASE laravelDB;
+```
+
+```
+CREATE USER laravel_user IDENTIFIED BY 'Test123-';
+```
+
+```
+GRANT ALL ON laravelDB.* TO 'laravel_user'@'%';
+```
