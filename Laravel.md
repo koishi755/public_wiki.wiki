@@ -726,7 +726,7 @@ routes/web.phpを編集します。<br>
 　routes/web.phpが指定しているクラスを記載しますので「class TestController」と記載します。<br>
 　public function indexもweb.phpで指定しているindexメソッドです。<br>
 　return view('tests.test');はresources/views配下のtest/test.blade.phpを参照することを意味しています。<br>
-![image](https://user-images.githubusercontent.com/46124641/194575575-c224d201-2d05-4fea-bd2b-0a81ca07eea6.png)
+![image](https://github.com/koishi755/public_wiki/blob/main/laravel/02_web.php.png)
 
 <br>　
 　
