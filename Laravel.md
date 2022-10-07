@@ -753,6 +753,10 @@ Route::get('/tests/test', [TestController::class, 'index']);
 
 <br>　
 
+
+```
+vim /var/www/laravel/laravel-project/app/Http/Controllers/TestController.php
+```
 ```
 <?php
 
