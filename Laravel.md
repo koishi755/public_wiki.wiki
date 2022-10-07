@@ -519,3 +519,25 @@ DB_DATABASE=laravelDB
 DB_USERNAME=laravel_user
 DB_PASSWORD=Test123-
 ```
+
+<br>
+
+　以下のコマンドを実行しテーブルを作成します。
+```
+cd /var/www/laravel/laravel-project
+php artisan migrate
+```
+<br>
+
+
+　laravelDB内にいくつかテーブルが作成されています。
+```
+use laravelDB;
+```
+
+```
+SHOW tables;
+```
+
+
+
