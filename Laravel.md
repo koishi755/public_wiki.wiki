@@ -719,6 +719,42 @@ routes/web.phpを編集します。<br>
 1. tests/testのURLにアクセスすると、TestControllerのindexを呼び出します。
 ![01_web.php](https://github.com/koishi755/public_wiki/blob/main/laravel/01_web.php.png)
 
+```
+<?php
+
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\TestController;
+
+/*
+|--------------------------------------------------------------------------
+| Web Routes
+|--------------------------------------------------------------------------
+|
+| Here is where you can register web routes for your application. These
+| routes are loaded by the RouteServiceProvider within a group which
+| contains the "web" middleware group. Now create something great!
+|
+*/
+
+Route::get('/', function () {
+    return view('welcome');
+});
+
+Route::get('/tests/test', [TestController::class, 'index']);
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class TestController extends Controller
+{
+    public function index(){
+        return view('tests/test');
+    }
+}
+
+
 
 <br>
 
@@ -729,6 +765,21 @@ routes/web.phpを編集します。<br>
 ![image](https://github.com/koishi755/public_wiki/blob/main/laravel/02_web.php.png)
 
 <br>　
+
+
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class TestController extends Controller
+{
+    public function index(){
+        return view('tests/test');
+    }
+}
+
 　
 　viewに記載したディレクトリとファイルを作成します。
 ```
