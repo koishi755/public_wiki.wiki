@@ -795,6 +795,10 @@ mkdir -p resources/views/tests
 touch resources/views/tests/test.blade.php
 ```
 
+　コントローラーを以下のように変更します。追記した箇所について説明します。<br>
+1. Testモデルを使用するために宣言
+1. Testsテーブルからデータを全件取得し、変数に格納
+1. 処理を止めて変数の中を確認することができる関数<br>
 
-
+![03_web](https://github.com/koishi755/public_wiki/blob/main/laravel/03_web.php.png)
 
