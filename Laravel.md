@@ -503,3 +503,19 @@ CREATE USER laravel_user IDENTIFIED BY 'Test123-';
 ```
 GRANT ALL ON laravelDB.* TO 'laravel_user'@'%';
 ```
+
+<br>
+
+　.envのDBの接続情報を設定していきます。
+```
+vim /var/www/laravel/laravel-project/.env
+```
+
+```
+DB_CONNECTION=mysql
+DB_HOST=172.16.0.14
+DB_PORT=3306
+DB_DATABASE=laravelDB
+DB_USERNAME=laravel_user
+DB_PASSWORD=Test123-
+```
