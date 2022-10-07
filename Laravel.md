@@ -262,7 +262,6 @@ systemctl restart nginx
 
 
 # Composer
-　
 　LaravelはComposerを使用してインストールします。なのでまずはComposerをインストールします。<br>
 [Composer](https://getcomposer.org/)
 
@@ -425,6 +424,8 @@ php artisan serve
 
 <br>
 
+## laravel用のNginxの設定
+
 　laravel-projectの所有者をnginxに変更します。
 ```
 cd /var/www/laravel ; chown -R nginx:nginx laravel-project/
@@ -456,6 +457,8 @@ server {
     }
 }
 ```
+
+## laravelの初期設定
 
 　タイムゾーンと言語の設定
 ```
@@ -539,5 +542,32 @@ use laravelDB;
 SHOW tables;
 ```
 
+## ルート
 
 
+
+```
+vim /var/www/laravel/laravel-project/routes/web.php
+```
+
+　中は以下のようになっています。「use Illuminate\Support\Facades\Route;」の部分でルーティングする機能を読み込んでいます。また「return view('welcome');」はviewの中のwelcomeを表示するという意味です。
+```
+<?php
+
+use Illuminate\Support\Facades\Route;
+
+/*
+|--------------------------------------------------------------------------
+| Web Routes
+|--------------------------------------------------------------------------
+|
+| Here is where you can register web routes for your application. These
+| routes are loaded by the RouteServiceProvider within a group which
+| contains the "web" middleware group. Now create something great!
+|
+*/
+
+Route::get('/', function () {
+    return view('welcome');
+});
+```
