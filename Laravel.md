@@ -571,3 +571,12 @@ Route::get('/', function () {
     return view('welcome');
 });
 ```
+
+<br>
+
+Viewは以下のディレクトリにあります。views配下の「welcome.blade.php」を変更するとLaravelの初期画面も変更されます。
+```
+/var/www/laravel/laravel-project/resources/views
+```
+
+
