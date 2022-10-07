@@ -713,3 +713,6 @@ ls -l /var/www/laravel/laravel-project/app/Http/Controllers/
 ## ルーティング　→　コントローラー　→　ビューの流れを実装
 
 
+![01_web.php](https://github.com/koishi755/public_wiki/blob/main/laravel/01_web.php.png)
+
+
