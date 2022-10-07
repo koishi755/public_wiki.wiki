@@ -802,6 +802,10 @@ touch resources/views/tests/test.blade.php
 
 ![03_web](https://github.com/koishi755/public_wiki/blob/main/laravel/03_web.php.png)
 
+<br>
+
+
+　
 ```
 <?php
 
@@ -822,6 +826,7 @@ class TestController extends Controller
 }
 ```
 
+　app/Http/Controllers/TestController.phpを以下のように変更します。compact('values')は変数$valuesをviewに引き渡しています。<br>
 
 ```
 <?php
@@ -842,6 +847,8 @@ class TestController extends Controller
     }
 }
 ```
+
+　resources/views/tests/test.blade.phpは以下のように記載し、変数$valuesの内容を全て取り出し表示させます。
 ```
 @foreach($values as $value)
 {{ $value->id }}<br>
