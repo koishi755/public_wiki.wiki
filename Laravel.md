@@ -494,7 +494,7 @@ APP_DEBUG=true
 
 <br>
 
-
+## Laravel用のDBの作成
 ```
 CREATE DATABASE laravelDB;
 ```
