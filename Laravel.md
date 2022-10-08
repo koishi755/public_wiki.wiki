@@ -386,7 +386,9 @@ $app->run();
 
 # Laravel
 
-[Laravelインストール](https://readouble.com/laravel/4.2/ja/quick.html)
+[Laravel公式ページ](https://readouble.com/)
+
+[Laravelインストール](https://readouble.com/laravel/9.x/ja/installation.html)
 
 Laravel　インストール用のディレクトリを作成<br>
 
