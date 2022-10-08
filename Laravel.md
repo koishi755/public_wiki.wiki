@@ -873,6 +873,8 @@ dd($count, $first, $where);
 
 ### クエリビルダ
 
+　use Illuminate\Support\Facades\DB;を追記します。$values変数に代入しているものがクエリビルダの書き方です。このように直感的にSQLを書くことができます。<br>
+
 ```
 <?php
 
