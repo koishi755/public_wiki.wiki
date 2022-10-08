@@ -858,7 +858,41 @@ class TestController extends Controller
 @endforeach
 ```
 
-## エロクアントとクエリビルダ
+<br>
+
+### よく使うメソッド
+
+```
+$count = Test::count();        // レコード数を取得
+$first = Test::findOrFail(1);  // クエリの結果を取得
+$where = Test::where('text', '=', 'text-test')->get();  // Where
+
+dd($count, $first, $where);
+```
 
 
+### クエリビルダ
 
+```
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use App\Models\Test;
+use Illuminate\Support\Facades\DB;
+
+class TestController extends Controller
+{
+    public function index(){
+
+        $values = DB::table('tests')->where('text', '=', 'text-test')
+        ->select('id', 'text')
+        ->get();
+
+        // dd($values);
+
+        return view('tests/test', compact('values'));
+    }
+}
+```
