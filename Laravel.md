@@ -1086,6 +1086,12 @@ vim lang/ja/validation.php
 ```
 
 
+```
+vim lang/ja.json
+```
+
+
+
 # Node.jsのインストール
 
 ```
@@ -1138,3 +1144,20 @@ sysctl fs.inotify.max_user_watches=524288
 echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf
 sysctl -p
 ```
+
+
+## 簡易的なWebアプリの作成
+　
+　モデルとマイグレーションファイルを同時に作成<br>
+```
+php artisan make:model ContactForm -m
+```
+
+```
+ls -l app/Models/ContactForm.php 
+```
+
+```
+ls -l database/migrations/
+```
+
