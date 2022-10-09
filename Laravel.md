@@ -959,6 +959,49 @@ php artisan breeze:install
 drwxr-xr-x. 2 root root 50 10月  9 18:39 Components
 ```
 
+　他にも以下のファイルやフォルダが更新されています。<br>
+```
+[root@localhost laravel-project]# ll resources/views/auth
+合計 24
+-rw-r--r--. 1 root root 1177 10月  9 18:47 confirm-password.blade.php
+-rw-r--r--. 1 root root 1270 10月  9 18:47 forgot-password.blade.php
+-rw-r--r--. 1 root root 2272 10月  9 18:47 login.blade.php
+-rw-r--r--. 1 root root 2401 10月  9 18:47 register.blade.php
+-rw-r--r--. 1 root root 1902 10月  9 18:47 reset-password.blade.php
+-rw-r--r--. 1 root root 1468 10月  9 18:47 verify-email.blade.php
+
+
+[root@localhost laravel-project]# ll resources/css/
+合計 4
+-rw-r--r--. 1 nginx nginx 59 10月  9 18:47 app.css
+[root@localhost laravel-project]# 
+[root@localhost laravel-project]# ll resources/js/
+合計 8
+-rw-r--r--. 1 nginx nginx   96 10月  9 18:47 app.js
+-rw-r--r--. 1 nginx nginx 1187  9月 20 22:19 bootstrap.js
+[root@localhost laravel-project]# 
+[root@localhost laravel-project]# 
+[root@localhost laravel-project]# ll resources/views/components/
+合計 44
+-rw-r--r--. 1 root root 3045 10月  9 18:47 application-logo.blade.php
+-rw-r--r--. 1 root root  278 10月  9 18:47 auth-card.blade.php
+-rw-r--r--. 1 root root  160 10月  9 18:47 auth-session-status.blade.php
+-rw-r--r--. 1 root root  199 10月  9 18:47 dropdown-link.blade.php
+-rw-r--r--. 1 root root 1370 10月  9 18:47 dropdown.blade.php
+-rw-r--r--. 1 root root  241 10月  9 18:47 input-error.blade.php
+-rw-r--r--. 1 root root  143 10月  9 18:47 input-label.blade.php
+-rw-r--r--. 1 root root  605 10月  9 18:47 nav-link.blade.php
+-rw-r--r--. 1 root root  398 10月  9 18:47 primary-button.blade.php
+-rw-r--r--. 1 root root  652 10月  9 18:47 responsive-nav-link.blade.php
+-rw-r--r--. 1 root root  232 10月  9 18:47 text-input.blade.php
+```
+
+
+
+
+
+
+
 # Node.jsのインストール
 
 ```
