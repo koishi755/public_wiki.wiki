@@ -1052,3 +1052,10 @@ npm run devを実行時以下のエラーが出た場合の対処<br>
 ```
 Error: ENOSPC: System limit for number of file watchers reached, watch
 ```
+
+```
+cat /proc/sys/fs/inotify/max_user_watches
+```
+```
+sysctl fs.inotify.max_user_watches=524288
+```
