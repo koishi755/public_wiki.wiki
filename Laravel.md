@@ -1005,7 +1005,10 @@ npm run dev
 
 ![image](https://user-images.githubusercontent.com/46124641/194754177-876a68b1-2f34-42ba-a181-565aca77ea47.png)
 
-
+　ルーティング一覧を取得。loginなどが増えていることを確認することができると思います。<br>
+```
+php artisan route:list
+```
 
 <br>
 
@@ -1014,6 +1017,12 @@ npm run dev
 npm run dev
 ```
 
+　<br>
+
+　public配下に新しく作成されたファイルの所有者の変更します。<br>
+```
+chown nginx:nginx -R public/
+```
 
 
 # Node.jsのインストール
