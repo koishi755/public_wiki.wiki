@@ -947,9 +947,17 @@ php artisan breeze:install
 ```
 
 
-
+　app/Models/User.phpではAuthenticatableなどが追記されています。<br>
 ![image](https://user-images.githubusercontent.com/46124641/194750304-dda924e7-77e6-4c80-81d5-1b80ab2d355b.png)
 
+<br>
+
+　app配下にViewというディレクトリが作成されています。<br>
+```
+[root@localhost laravel-project]# ll app/View/
+合計 0
+drwxr-xr-x. 2 root root 50 10月  9 18:39 Components
+```
 
 # Node.jsのインストール
 
