@@ -1014,13 +1014,26 @@ npm run dev
 # Node.jsのインストール
 
 ```
-yum -y install nodejs
+yum -y install nodejs npm
 ```
 
 ```
 node -v
 ```
 　
+<br>
+別のインストール方法
+
+```
+https://nodejs.org/dist/v16.17.1/node-v16.17.1-linux-x64.tar.xz
+```
+```
+xz -dv node-v16.17.1-linux-x64.tar.xz
+```
+```
+tar xfv node-v16.17.1-linux-x64.tar
+```
+
 　PATHが通っているディレクトリにシンボリックリンクを作成
 ```
 ln -s /root/node-v16.17.1-linux-x64/bin/npm /usr/bin/npm
@@ -1028,4 +1041,7 @@ ln -s /root/node-v16.17.1-linux-x64/bin/npm /usr/bin/npm
 
 ```
 npm -v
+```
+```
+ln -s /root/node-v16.17.1-linux-x64/bin/node /usr/bin/node
 ```
