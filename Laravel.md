@@ -1206,5 +1206,12 @@ return new class extends Migration
 };
 ```
 
-
-
+### よく使うマイグレーションコマンド
+```
+php artisan migrate // マイグレーション実施
+php artisan migrate:status // 状態表示
+php artisan migrate:rollback // 1つ戻す
+php artisan migrate:rollback --step=2 // 2つ戻す
+php artisan migrate:refresh // ロールバックして再実行
+php artisan migrate:fresh // テーブル削除して再実行
+```
