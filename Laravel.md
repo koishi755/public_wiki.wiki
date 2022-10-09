@@ -1002,6 +1002,11 @@ drwxr-xr-x. 2 root root 50 10月  9 18:39 Components
 npm run dev
 ```
 
+
+![image](https://user-images.githubusercontent.com/46124641/194754177-876a68b1-2f34-42ba-a181-565aca77ea47.png)
+
+
+
 <br>
 
 　本番用にファイル出力
