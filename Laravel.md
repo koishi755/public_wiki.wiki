@@ -997,8 +997,17 @@ drwxr-xr-x. 2 root root 50 10月  9 18:39 Components
 ```
 
 
+　開発サーバーの起動
+```
+npm run dev
+```
 
+<br>
 
+　本番用にファイル出力
+```
+npm run dev
+```
 
 
 
