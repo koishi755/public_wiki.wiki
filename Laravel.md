@@ -898,3 +898,18 @@ class TestController extends Controller
     }
 }
 ```
+
+## Blade
+
+[bladeマニュアル](https://readouble.com/laravel/9.x/ja/blade.html)
+
+
+# Node.jsのインストール
+
+```
+yum -y install nodejs
+```
+
+```
+node -v
+```
