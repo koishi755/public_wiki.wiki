@@ -917,12 +917,38 @@ composer require laravel/breeze:^1.13 --dev
         "laravel/breeze": "^1.13",
 ```
 
+```
+php artisan breeze:install
+```
+
+<br>
+
+　インストール後各設定ファイルが更新されているので見ていきましょう。<br>
+```
+[root@localhost laravel-project]# cat package.json 
+{
+    "private": true,
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build"
+    },
+    "devDependencies": {
+        "@tailwindcss/forms": "^0.5.2",　//追記された箇所
+        "alpinejs": "^3.4.2",            //追記された箇所
+        "autoprefixer": "^10.4.2",
+        "axios": "^0.27",
+        "laravel-vite-plugin": "^0.6.0",
+        "lodash": "^4.17.19",
+        "postcss": "^8.4.6",
+        "tailwindcss": "^3.1.0",        //追記された箇所
+        "vite": "^3.0.0"
+    }
+}
+```
 
 
 
-
-
-
+![image](https://user-images.githubusercontent.com/46124641/194750304-dda924e7-77e6-4c80-81d5-1b80ab2d355b.png)
 
 
 # Node.jsのインストール
