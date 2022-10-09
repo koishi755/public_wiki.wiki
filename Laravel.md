@@ -1045,3 +1045,10 @@ npm -v
 ```
 ln -s /root/node-v16.17.1-linux-x64/bin/node /usr/bin/node
 ```
+
+# エラー
+npm run devを実行時以下のエラーが出た場合の対処<br>
+
+```
+Error: ENOSPC: System limit for number of file watchers reached, watch
+```
