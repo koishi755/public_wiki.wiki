@@ -906,6 +906,24 @@ class TestController extends Controller
 ### Laravel Breeze
 [Laravel Breeze](https://readouble.com/laravel/9.x/ja/starter-kits.html)
 
+　インストール
+```
+composer require laravel/breeze:^1.13 --dev
+```
+　
+　インストールするとcomposer.jsonが以下のように更新されます。
+```
+[root@localhost laravel-project]# grep "laravel/breeze" composer.json
+        "laravel/breeze": "^1.13",
+```
+
+
+
+
+
+
+
+
 
 # Node.jsのインストール
 
