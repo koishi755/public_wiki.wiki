@@ -934,3 +934,12 @@ yum -y install nodejs
 ```
 node -v
 ```
+　
+　PATHが通っているディレクトリにシンボリックリンクを作成
+```
+ln -s /root/node-v16.17.1-linux-x64/bin/npm /usr/bin/npm
+```
+
+```
+npm -v
+```
