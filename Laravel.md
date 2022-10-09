@@ -1065,6 +1065,6 @@ cat /proc/sys/fs/inotify/max_user_watches
 sysctl fs.inotify.max_user_watches=524288
 ```
 ```
-fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf
+echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf
 sysctl -p
 ```
