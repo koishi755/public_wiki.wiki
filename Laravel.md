@@ -1055,6 +1055,24 @@ npm run dev
 chown nginx:nginx -R public/
 ```
 
+## エラーメッセージの日本語化
+
+　新しくディレクトリを作成し、以下のファイルを編集します。<br>
+
+　
+```
+mkdir -p lang/ja
+vim lang/ja/auth.php
+vim lang/ja/pagination.php
+vim lang/ja/passwords.php
+vim lang/ja/validation.php
+```
+
+　ファイルの内容は以下のリンクからそれぞれコピーして編集します。<br>
+[Laravel  言語ファイル](https://readouble.com/laravel/9.x/ja/)<br>
+![image](https://user-images.githubusercontent.com/46124641/194758712-620429d4-c698-4f7f-9226-5799c4572278.png)
+
+
 
 # Node.jsのインストール
 
