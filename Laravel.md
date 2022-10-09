@@ -903,6 +903,9 @@ class TestController extends Controller
 
 [bladeマニュアル](https://readouble.com/laravel/9.x/ja/blade.html)
 
+### Laravel Breeze
+[Laravel Breeze](https://readouble.com/laravel/9.x/ja/starter-kits.html)
+
 
 # Node.jsのインストール
 
