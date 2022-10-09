@@ -1072,6 +1072,18 @@ vim lang/ja/validation.php
 [Laravel  言語ファイル](https://readouble.com/laravel/9.x/ja/)<br>
 ![image](https://user-images.githubusercontent.com/46124641/194758712-620429d4-c698-4f7f-9226-5799c4572278.png)
 
+<br>
+
+　以下のファイルにパスワードという文字を日本語で表示するよう設定します。<br>
+
+```
+vim lang/ja/validation.php
+```
+```
+    'attributes' => [
+        'password' => 'パスワード'
+    ],
+```
 
 
 # Node.jsのインストール
