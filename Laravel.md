@@ -1320,7 +1320,7 @@ php artisan route:list | grep contacts
 <br>
 
 
-　ルート情報に名前を付ける
+　ルート情報に名前を付ける（[リソースルートの命名](https://readouble.com/laravel/9.x/ja/controllers.html#restful-naming-resource-routes)
 　最終行に「Route::get('contacts', [ ContactFormController::class, 'index'])->name('contacts.index');」と記載しています。<br>
 　->name('contacts.index');が名前を表しています。<br>
 ```
