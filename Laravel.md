@@ -1418,10 +1418,21 @@ ls -l app/View/Components/GuestLayout.php
 
 <br>
 
-　「app/View/Components/GuestLayout.php」の中に「return view('layouts.guest');」という記載があります。これは「resources/views/layouts/guest.blade.php 」
+　「app/View/Components/GuestLayout.php」の中に「return view('layouts.guest');」という記載があります。これは「resources/views/layouts/guest.blade.php 」を参照しています。
 
 ![image](https://user-images.githubusercontent.com/46124641/194960580-f164916e-90d6-4e90-b50b-4621c17dcda4.png)
 
+
+<br>
+
+　「resources/views/layouts/guest.blade.php 」を見てみましょう。<br>
+
+1. 文字列を変換し、設定されている言語情報を取得。{{}}内はPHPが記述できる。
+1. 「config/app.php」内のnameを参照しています。「grep name config/app.php | grep Laravel」で確認できます。
+1. cssやjsのファイル
+1. 別途以下に解説
+
+![04_guest.blade.php.png](https://github.com/koishi755/public_wiki/blob/main/laravel/04_guest.blade.php.png)
 
 <br>
 
