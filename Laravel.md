@@ -1418,9 +1418,18 @@ ls -l app/View/Components/GuestLayout.php
 
 <br>
 
+　「app/View/Components/GuestLayout.php」の中に「return view('layouts.guest');」という記載があります。これは「resources/views/layouts/guest.blade.php 」
+
+![image](https://user-images.githubusercontent.com/46124641/194960580-f164916e-90d6-4e90-b50b-4621c17dcda4.png)
 
 
+<br>
+
+　「resources/views/layouts/guest.blade.php 」の中に「{{ $slot }}」という記載があります。
+
+![image](https://user-images.githubusercontent.com/46124641/194960867-6e98ccf4-2b61-4307-9007-ad270dcd8424.png)
 
 
-
-
+```
+vim resources/views/layouts/guest.blade.php 
+```
