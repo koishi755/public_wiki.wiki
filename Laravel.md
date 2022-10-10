@@ -1363,9 +1363,14 @@ Route::get('contacts', [ ContactFormController::class, 'index'])->name('contacts
 
 <br>
 
+　indexメソッドにreturnを追記します。<br>「return view('contacts.index');」<br>
 ```
 vim app/Http/Controllers/ContactFormController.php 
 ```
 
 [ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/01_ContactFormController.php)
 
+　viewで表示するファイルを作成します。<br>
+```
+mkdir -p resources/views/contacts ; touch resources/views/contacts/index.blade.php
+```
