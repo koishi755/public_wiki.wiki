@@ -1436,7 +1436,8 @@ ls -l app/View/Components/GuestLayout.php
 
 <br>
 
-　「resources/views/layouts/guest.blade.php 」の中に「{{ $slot }}」という記載があります。「{{ $slot }}」には
+　４についての解説<br>
+　「resources/views/layouts/guest.blade.php 」の中に「{{ $slot }}」という記載があります。
 
 ![image](https://user-images.githubusercontent.com/46124641/194960867-6e98ccf4-2b61-4307-9007-ad270dcd8424.png)
 
