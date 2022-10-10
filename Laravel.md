@@ -1388,5 +1388,35 @@ mkdir -p resources/views/contacts ; touch resources/views/contacts/index.blade.p
 
 　再度「http://IPアドレス/contacts」にアクセスすると「resources/views/contacts/index.blade.php」の内容が表示されます。<br>
 
+## ログイン画面について
+
+　ログイン画面を表示しているviewは以下になります。<br>
+```
+vim resources/views/auth/login.blade.php 
+```
+
+　「<x-auth-card>」や「<x-auth-session-status」などxから始まるタグがあります。これはbladeのコンポーネントを使用することを意味しています。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/194958875-9ffca3b3-ea3b-4689-a368-8a7e53f34103.png)
+
+　<br>
+
+　コンポーネントは以下のフォルダに格納されています。<br>
+```
+ls -l resources/views/components/auth-card.blade.php ; ls -l resources/views/components/auth-session-status.blade.php
+```
+
+<br>
+　
+　「<x-guest-layout>」は以下のフォルダにあります。このように「login.blade.php 」のコンポーネントは「resources/views/components/」と「app/View/Components/」配下に格納されています。<br>
+```
+ls -l app/View/Components/GuestLayout.php
+```
+<br>
+
+
+
+
+
 
 
