@@ -1215,3 +1215,39 @@ php artisan migrate:rollback --step=2 // 2つ戻す
 php artisan migrate:refresh // ロールバックして再実行
 php artisan migrate:fresh // テーブル削除して再実行
 ```
+
+
+
+```
+vim routes/web.php
+```
+
+```
+<?php
+
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\TestController;
+
+/*
+|--------------------------------------------------------------------------
+| Web Routes
+|--------------------------------------------------------------------------
+|
+| Here is where you can register web routes for your application. These
+| routes are loaded by the RouteServiceProvider within a group which
+| contains the "web" middleware group. Now create something great!
+|
+*/
+
+Route::get('/', function () {
+    return view('welcome');
+});
+
+Route::get('/dashboard', function () {
+    return view('dashboard');
+})->middleware(['auth', 'verified'])->name('dashboard');
+
+Route::get('/tests/test', [TestController::class, 'index']);
+
+require __DIR__.'/auth.php';
+```
