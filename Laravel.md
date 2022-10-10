@@ -1376,11 +1376,17 @@ mkdir -p resources/views/contacts ; touch resources/views/contacts/index.blade.p
 ```
 
 
-　ブラウザから「http://192.168.56.2/contacts」にアクセスします。そうすると認証画面にリダイレクトされます。<br>
+　ブラウザから「http://IPアドレス/contacts」にアクセスします。そうすると認証画面にリダイレクトされます。<br>
 ![image](https://user-images.githubusercontent.com/46124641/194957472-6fdd7f2e-7e5f-4a92-a61d-8b32ff244130.png)
 
 
 <br>
-
+　登録画面からユーザー登録をします。<br>
 ![image](https://user-images.githubusercontent.com/46124641/194957630-403f4917-54d1-4021-a33f-ce032ee9afe5.png)
+　
+　<br>
+
+　再度「http://IPアドレス/contacts」にアクセスすると「resources/views/contacts/index.blade.php」の内容が表示されます。<br>
+
+
 
