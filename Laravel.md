@@ -1255,6 +1255,26 @@ require __DIR__.'/auth.php';
 ## リソースコントローラ
 
 [リソースコントローラ　マニュアル](https://readouble.com/laravel/9.x/ja/controllers.html#resource-controllers)
+
+　以下のコマンドを実行するとＣＲＵＤに必要なコントローラーが作成されます。<br>
 ```
 php artisan make:controller ContactFormController --resource 
 ```
+
+　コントローラーが作成されたことを確認します。<br>
+```
+ls -l app/Http/Controllers/ContactFormController.php
+```
+
+
+<br>
+　
+　作成したコントローラーをroutes/web.phpに追加します。<br>
+```
+vim routes/web.php
+```
+
+```
+```
+
+
