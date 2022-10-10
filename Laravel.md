@@ -1425,11 +1425,10 @@ ls -l app/View/Components/GuestLayout.php
 
 <br>
 
-　「resources/views/layouts/guest.blade.php 」の中に「{{ $slot }}」という記載があります。
+　「resources/views/layouts/guest.blade.php 」の中に「{{ $slot }}」という記載があります。「{{ $slot }}」には
 
 ![image](https://user-images.githubusercontent.com/46124641/194960867-6e98ccf4-2b61-4307-9007-ad270dcd8424.png)
 
 
-```
-vim resources/views/layouts/guest.blade.php 
-```
+「{{ $slot }}」には「resources/views/auth/login.blade.php」の<x-guest-layout></x-guest-layout>タグに挟まれた内容が表示されます。
+
