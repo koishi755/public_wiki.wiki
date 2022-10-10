@@ -1217,7 +1217,7 @@ php artisan migrate:fresh // テーブル削除して再実行
 ```
 
 
-
+　laravel/breezeをインストールした後はコントローラーが初期状態になってしまうのでtests/testへのルーティングを追記します。<br>
 ```
 vim routes/web.php
 ```
