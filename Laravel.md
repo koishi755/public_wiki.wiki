@@ -1442,16 +1442,9 @@ ls -l app/View/Components/GuestLayout.php
 ![image](https://user-images.githubusercontent.com/46124641/194960867-6e98ccf4-2b61-4307-9007-ad270dcd8424.png)
 
 
-「{{ $slot }}」には「resources/views/auth/login.blade.php」の<x-guest-layout></x-guest-layout>タグに挟まれた内容が表示されます。
+「{{ $slot }}」には「resources/views/auth/login.blade.php」の<pre><x-guest-layout></x-guest-layout></pre>タグに挟まれた内容が表示されます。
 
 
 
 
 
-<pre>
-    <code>
-
-この中にコードを記述する
-
-    </code>
-</pre>
