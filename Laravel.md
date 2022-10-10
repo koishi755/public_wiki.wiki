@@ -1444,3 +1444,14 @@ ls -l app/View/Components/GuestLayout.php
 
 「{{ $slot }}」には「resources/views/auth/login.blade.php」の<x-guest-layout></x-guest-layout>タグに挟まれた内容が表示されます。
 
+
+
+
+
+<pre>
+    <code>
+
+この中にコードを記述する
+
+    </code>
+</pre>
