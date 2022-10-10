@@ -1397,7 +1397,8 @@ vim resources/views/auth/login.blade.php
 
 　「<x-auth-card>」や「<x-auth-session-status」などxから始まるタグがあります。これはbladeのコンポーネントを使用することを意味しています。<br>
 
-![image](https://user-images.githubusercontent.com/46124641/194957630-403f4917-54d1-4021-a33f-ce032ee9afe5.png)
+![image](https://user-images.githubusercontent.com/46124641/194959978-61449cc7-de57-4ab3-958b-a7d13723f798.png)
+
 
 　<br>
 
