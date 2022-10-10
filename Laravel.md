@@ -1251,3 +1251,10 @@ Route::get('/tests/test', [TestController::class, 'index']);
 
 require __DIR__.'/auth.php';
 ```
+
+## リソースコントローラ
+
+[リソースコントローラ　マニュアル](https://readouble.com/laravel/9.x/ja/controllers.html#resource-controllers)
+```
+php artisan make:controller ContactFormController --resource 
+```
