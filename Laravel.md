@@ -1374,3 +1374,13 @@ vim app/Http/Controllers/ContactFormController.php
 ```
 mkdir -p resources/views/contacts ; touch resources/views/contacts/index.blade.php
 ```
+
+
+　ブラウザから「http://192.168.56.2/contacts」にアクセスします。そうすると認証画面にリダイレクトされます。<br>
+![image](https://user-images.githubusercontent.com/46124641/194957472-6fdd7f2e-7e5f-4a92-a61d-8b32ff244130.png)
+
+
+<br>
+
+![image](https://user-images.githubusercontent.com/46124641/194957630-403f4917-54d1-4021-a33f-ce032ee9afe5.png)
+
