@@ -1363,5 +1363,9 @@ Route::get('contacts', [ ContactFormController::class, 'index'])->name('contacts
 
 <br>
 
+```
+vim app/Http/Controllers/ContactFormController.php 
+```
 
+[ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/01_ContactFormController.php)
 
