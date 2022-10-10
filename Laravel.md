@@ -1317,3 +1317,51 @@ Route::resource('contacts', ContactFormController::class);
 ```
 php artisan route:list | grep contacts
 ```
+<br>
+
+
+　ルート情報に名前を付ける
+　最終行に「Route::get('contacts', [ ContactFormController::class, 'index'])->name('contacts.index');」と記載しています。<br>
+　->name('contacts.index');が名前を表しています。<br>
+```
+vim routes/web.php
+```
+```
+<?php
+
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\TestController;
+use App\Http\Controllers\ContactFormController;
+
+/*
+|--------------------------------------------------------------------------
+| Web Routes
+|--------------------------------------------------------------------------
+|
+| Here is where you can register web routes for your application. These
+| routes are loaded by the RouteServiceProvider within a group which
+| contains the "web" middleware group. Now create something great!
+|
+*/
+
+Route::get('/', function () {
+    return view('welcome');
+});
+
+Route::get('/dashboard', function () {
+    return view('dashboard');
+})->middleware(['auth', 'verified'])->name('dashboard');
+
+Route::get('/tests/test', [TestController::class, 'index']);
+
+
+require __DIR__.'/auth.php';
+
+// Route::resource('contacts', ContactFormController::class);
+Route::get('contacts', [ ContactFormController::class, 'index'])->name('contacts.index');
+```
+
+<br>
+
+
+
