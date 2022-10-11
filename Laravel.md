@@ -1466,12 +1466,20 @@ ls -l app/View/Components/GuestLayout.php
 　「resources/views/auth/login.blade.php」に「&lt;form method="POST" action="{{ route('login') }}"&gt;」という記載があります。これは「login」という名前のURLを作成します。<br>
 
 
+## 新規登録画面
 
 　「dashboard.blade.php」をコピーして「index.blade.php」を作成します。
 ```
-cp -p resources/views/dashboard.blade.php resources/views/index.blade.php
+cp -p resources/views/dashboard.blade.php resources/views/contacts/index.blade.php
 ```
 
 <br>
+
+内容を以下のように変更します。ここでのポイントは
+
+```
+<a href="{{ route('contacts.create') }}">新規チケット</a>
+```
+[index.blade.php](https://github.com/koishi755/public_wiki/blob/main/laravel/index.blade.php)
 
 
