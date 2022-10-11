@@ -1496,8 +1496,16 @@ vim routes/web.php
 
 <br>
 
+　コントローラーにreturn対象のviewを指定します。
 ```
 vim app/Http/Controllers/ContactFormController.php
 ```
 
+![image](https://user-images.githubusercontent.com/46124641/195206076-affdb348-2b56-4ffe-befd-c9bbff2bdb26.png)
+
+
 [ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/02_ContactFormController.php)
+
+```
+vim resources/views/contacts/create.blade.php
+```
