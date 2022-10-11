@@ -1466,4 +1466,6 @@ ls -l app/View/Components/GuestLayout.php
 　「resources/views/auth/login.blade.php」に「<form method="POST" action="{{ route('login') }}">」という記載があります。これは「login」という名前のURLを作成します。<br>
 
 
+&lt;form method="POST" action="{{ route('login') }}"&gt;
+
 
