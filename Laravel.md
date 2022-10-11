@@ -1445,6 +1445,20 @@ ls -l app/View/Components/GuestLayout.php
 「{{ $slot }}」には「resources/views/auth/login.blade.php」の&lt;x-guest-layout&gt;&lt;/x-guest-layout&gt;タグに挟まれた内容が表示されます。
 
 
+　<br>
 
+　「resources/views/auth/login.blade.php」には以下のようにスロットを&lt;x-slot name="logo"&gt;と記載しています。これはスロットにlogoという名前を付けています。
+
+![image](https://user-images.githubusercontent.com/46124641/194974373-8a67db13-6176-4be4-a5cf-8d2126b42825.png)
+
+<br>
+
+　このスロットを使うには{{ $logo }}というように記載します。<br>
+「resources/views/components/auth-card.blade.php」
+
+![image](https://user-images.githubusercontent.com/46124641/194974804-25cd0c04-f74c-4010-b166-36924e635e1b.png)
+
+
+<br>
 
 
