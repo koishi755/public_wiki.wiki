@@ -1506,8 +1506,19 @@ vim app/Http/Controllers/ContactFormController.php
 
 [ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/02_ContactFormController.php)
 
+<br>
+
 
 　[Tailblocks](https://tailblocks.cc/)を参照してフォームを作成します。
 ```
 vim resources/views/contacts/create.blade.php
 ```
+
+
+[create.blade.php](https://github.com/koishi755/public_wiki/blob/main/laravel/create.blade.php)
+
+<br>
+
+
+
+
