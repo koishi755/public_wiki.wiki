@@ -1467,5 +1467,11 @@ ls -l app/View/Components/GuestLayout.php
 
 
 
+　「dashboard.blade.php」をコピーして「index.blade.php」を作成します。
+```
+cp -p resources/views/dashboard.blade.php resources/views/index.blade.php
+```
+
+<br>
 
 
