@@ -1496,4 +1496,8 @@ vim routes/web.php
 
 <br>
 
+```
+vim app/Http/Controllers/ContactFormController.php
+```
 
+[ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/02_ContactFormController.php)
