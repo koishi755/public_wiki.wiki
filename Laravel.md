@@ -1475,11 +1475,25 @@ cp -p resources/views/dashboard.blade.php resources/views/contacts/index.blade.p
 
 <br>
 
-内容を以下のように変更します。ここでのポイントは
+　ここでのポイントは以下のように名前付きルートを設定しています。<br>
 
 ```
 <a href="{{ route('contacts.create') }}">新規チケット</a>
 ```
-[index.blade.php](https://github.com/koishi755/public_wiki/blob/main/laravel/index.blade.php)
+
+
+[参照　index.blade.php](https://github.com/koishi755/public_wiki/blob/main/laravel/index.blade.php)
+
+<br>
+
+　ルーティングの情報を追記します。ここでは「Route::get('/create', 'create')->name('create');」追記します。<br>
+
+```
+vim routes/web.php 
+```
+
+[web.php](https://github.com/koishi755/public_wiki/blob/main/laravel/04_web.php)
+
+<br>
 
 
