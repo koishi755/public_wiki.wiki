@@ -1461,4 +1461,9 @@ ls -l app/View/Components/GuestLayout.php
 
 <br>
 
+[route()ヘルパ関数](https://readouble.com/laravel/9.x/ja/helpers.html#method-route)
+
+　「resources/views/auth/login.blade.php」に「<form method="POST" action="{{ route('login') }}">」という記載があります。これは「login」という名前のURLを作成します。<br>
+
+
 
