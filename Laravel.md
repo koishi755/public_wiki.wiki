@@ -1520,5 +1520,35 @@ vim resources/views/contacts/create.blade.php
 <br>
 
 
+## Store
+
+　「web.php」にStoreメソッドを呼び出すルーティングを記載します。今回は「Route::post('/', 'store')->name('store');」を追記しています。
+
+```
+vim routes/web.php
+```
+
+[web.php](https://github.com/koishi755/public_wiki/blob/main/laravel/05_web.php)
+
+<br>
+
+
+　次に「create.blade.php」にform内のactionを追記します。<br>
+```
+<form method="post" action="{{ route('contacts.store') }}">
+```
+
+```
+vim resources/views/contacts/create.blade.php
+```
+
+[create.blade.php](https://github.com/koishi755/public_wiki/blob/main/laravel/02_create.blade.php)
+
+
+<br>
+
+
+
+
 
 
