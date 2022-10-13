@@ -1562,4 +1562,14 @@ vim app/Models/ContactForm.php
 <br>
 
 
+　ContactFormController.phpを編集します。ここではsotre関数を編集します。またモデルファイルを読み込むため「use App\Models\ContactForm;」を追記します。
 
+
+![image](https://user-images.githubusercontent.com/46124641/195471062-1f7f7268-823b-41db-bfe0-d5f63bd0a862.png)
+
+
+```
+vim app/Http/Controllers/ContactFormController.php
+```
+
+[ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/ContactFormController.php)
