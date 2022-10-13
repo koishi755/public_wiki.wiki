@@ -1644,7 +1644,6 @@ vim app/Http/Controllers/ContactFormController.php
 ```
 
 <br>
-<br>
 
 　indexメソッドにContactFormからidやnameを取得する分を記載します。<br>
 ![image](https://user-images.githubusercontent.com/46124641/195486337-d0e169f1-0bcd-4cc9-93e0-23c3a844b270.png)
@@ -1663,4 +1662,21 @@ vim resources/views/contacts/index.blade.php
 
 [index.blade.php](https://github.com/koishi755/public_wiki/blob/main/laravel/02_index.blade.php)
 
+## 詳細画面の作成
 
+```
+vim routes/web.php 
+```
+　「Route::get('/{id}', 'show')->name('show');」を最終行に追記。
+![image](https://user-images.githubusercontent.com/46124641/195595950-c2506a5b-a904-4aa1-abfb-31c51e5cdb3b.png)
+
+
+　コントローラーにshowメソッドの処理を記載します。<br>
+```
+vim app/Http/Controllers/ContactFormController.php
+```
+
+
+```
+vim resources/views/contacts/show.blade.php
+```
