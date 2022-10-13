@@ -1688,3 +1688,13 @@ vim resources/views/contacts/show.blade.php
 ```
 
 [show.blade.php](https://github.com/koishi755/public_wiki/blob/main/laravel/show.blade.php)
+
+## 編集画面作成
+
+
+
+
+
+```
+vim resources/views/contacts/edit.blade.php
+```
