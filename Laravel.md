@@ -1548,7 +1548,18 @@ vim resources/views/contacts/create.blade.php
 <br>
 
 
+　ContactForm.phpを編集します。「protected $fillable」以下を編集しています。<br>
 
+![image](https://user-images.githubusercontent.com/46124641/195470344-40f277c5-c52c-4d59-813e-9abce0984d12.png)
+
+
+```
+vim app/Models/ContactForm.php
+```
+
+[ContactForm.php](https://github.com/koishi755/public_wiki/blob/main/laravel/ContactForm.php)
+
+<br>
 
 
 
