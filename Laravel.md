@@ -1686,3 +1686,5 @@ vim app/Http/Controllers/ContactFormController.php
 ```
 vim resources/views/contacts/show.blade.php
 ```
+
+[show.blade.php](https://github.com/koishi755/public_wiki/blob/main/laravel/show.blade.php)
