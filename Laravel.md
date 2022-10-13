@@ -1630,3 +1630,7 @@ vim app/Http/Controllers/ContactFormController.php
 　実際に入力してみます。<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/195471543-1e149528-b3b5-4ff6-be45-623920a1add0.png)
+
+
+![image](https://user-images.githubusercontent.com/46124641/195479116-d687be88-5a6b-4840-946d-ce7e05d9b248.png)
+
