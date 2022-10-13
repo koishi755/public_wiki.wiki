@@ -1573,3 +1573,10 @@ vim app/Http/Controllers/ContactFormController.php
 ```
 
 [ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/ContactFormController.php)
+
+
+<br>
+
+　実際に入力してみます。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/195471543-1e149528-b3b5-4ff6-be45-623920a1add0.png)
