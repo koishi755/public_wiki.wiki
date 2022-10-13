@@ -1632,5 +1632,25 @@ vim app/Http/Controllers/ContactFormController.php
 ![image](https://user-images.githubusercontent.com/46124641/195471543-1e149528-b3b5-4ff6-be45-623920a1add0.png)
 
 
+　DBにデータが保存されました。<br>
 ![image](https://user-images.githubusercontent.com/46124641/195479116-d687be88-5a6b-4840-946d-ce7e05d9b248.png)
+
+<br>
+
+　
+　DBの登録したデータを表示させます。まずコントローラーファイルを編集します。<br>
+```
+vim app/Http/Controllers/ContactFormController.php
+```
+
+<br>
+<br>
+
+　indexメソッドにContactFormからidやnameを取得する分を記載します。<br>
+![image](https://user-images.githubusercontent.com/46124641/195486337-d0e169f1-0bcd-4cc9-93e0-23c3a844b270.png)
+
+<br>
+
+
+
 
