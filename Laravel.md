@@ -1651,6 +1651,16 @@ vim app/Http/Controllers/ContactFormController.php
 
 <br>
 
+[ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/03_ContactFormController.php)
+<br><br>
 
+　「index.blade.php」にforeachでDBの内容を記載します。<br>
+
+```
+vim resources/views/contacts/index.blade.php
+```
+![image](https://user-images.githubusercontent.com/46124641/195588689-2d02a24f-1ba7-41cf-8d02-2a7270267d5b.png)
+
+[index.blade.php](https://github.com/koishi755/public_wiki/blob/main/laravel/02_index.blade.php)
 
 
