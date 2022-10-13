@@ -1215,6 +1215,56 @@ php artisan migrate:rollback --step=2 // 2つ戻す
 php artisan migrate:refresh // ロールバックして再実行
 php artisan migrate:fresh // テーブル削除して再実行
 ```
+<br>
+<br>
+
+　新しくカラムを追加します。以下のコマンドを実行し、マイグレーションファイルを作成します。<br>
+```
+php artisan make:migration add_title_to_contact_forms_table
+```
+
+<br>
+<br>
+
+　ファイルが作成されたことを確認します。
+```
+ls -l database/migrations/ | grep add_title_to_contact_forms_table
+```
+
+```
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     *
+     * @return void
+     */
+    public function up()
+    {
+        Schema::table('contact_forms', function (Blueprint $table) {
+            $table->string('title', 50)->after('name');
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     *
+     * @return void
+     */
+    public function down()
+    {
+        Schema::table('contact_forms', function (Blueprint $table) {
+            $table->dropColumn('title');
+        });
+    }
+};
+```
 
 
 　laravel/breezeをインストールした後はコントローラーが初期状態になってしまうのでtests/testへのルーティングを追記します。<br>
