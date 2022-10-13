@@ -1679,6 +1679,10 @@ vim app/Http/Controllers/ContactFormController.php
 ![image](https://user-images.githubusercontent.com/46124641/195605891-d5982a5c-cc52-4505-abaf-72d4f7796921.png)
 
 
+[ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/04_ContactFormController.php)
+
+
+　「show.blade.php」を編集します。<br>
 ```
 vim resources/views/contacts/show.blade.php
 ```
