@@ -1701,3 +1701,11 @@ vim resources/views/contacts/edit.blade.php
 
 
 [edit.blade.php](https://github.com/koishi755/public_wiki/blob/main/laravel/https://github.com/koishi755/public_wiki/blob/main/laravel/edit.blade.php)
+
+
+```
+vim app/Http/Controllers/ContactFormController.php
+```
+
+
+[ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/05_ContactFormController.php)
