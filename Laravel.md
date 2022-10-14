@@ -1710,6 +1710,15 @@ vim app/Http/Controllers/ContactFormController.php
 
 [ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/05_ContactFormController.php)
 
+　編集画面へのリンクを記載します。
+```
+vim resources/views/contacts/show.blade.php
+```
+
+![image](https://user-images.githubusercontent.com/46124641/195880316-394ef7b1-0f3d-4d0a-b879-805cd46bf1c5.png)
+
+[show.blade.php](https://github.com/koishi755/public_wiki/blob/main/laravel/02_show.blade.php)
+
 
 ## バリエーション
 　
