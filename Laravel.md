@@ -1709,3 +1709,20 @@ vim app/Http/Controllers/ContactFormController.php
 
 
 [ContactFormController.php](https://github.com/koishi755/public_wiki/blob/main/laravel/05_ContactFormController.php)
+
+
+## バリエーション
+　
+　以下のコマンドを実行し、バリエーション用のファイルを作成します。
+```
+php artisan make:request StoreContactRequest
+```
+
+<br><br>
+
+　バリエーション用のファイルを編集します。
+```
+vim app/Http/Requests/StoreContactRequest.php
+```
+
+
