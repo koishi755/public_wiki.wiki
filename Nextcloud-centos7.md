@@ -71,8 +71,10 @@ yum module reset php
 ```
 
 ```
-yum module install php:remi-7.4
+yum -y install libtcl8.5.so
 ```
+yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php74 php-fpm php74 php-gd php-mbstring php-intl php-pecl-apcu php-mysqlnd php-opcache php-json php-zip
+yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php74 php74
 
 
 ```
