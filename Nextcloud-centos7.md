@@ -42,6 +42,9 @@ vim /etc/httpd/conf.d/nextcloud.conf
 </VirtualHost>
 ```
 
+```
+setenforce 0
+```
 
 ```
 systemctl enable httpd.service
