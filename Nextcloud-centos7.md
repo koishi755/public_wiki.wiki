@@ -91,12 +91,10 @@ yum -y install http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
 
 PHPのインストール
 ```
-yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php-fpm php-mysql php-mbstring php-pear php-gd
+yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php74 php-fpm php74 php-gd php-mbstring php-intl php-pecl-apcu php-mysqlnd php-opcache php-json php-zip
 ```
 
-```
-yum install -y php php-gd php-mbstring php-intl php-pecl-apcu php-mysqlnd php-opcache php-json php-zip
-```
+
 
 ```
 yum install -y mariadb mariadb-server
