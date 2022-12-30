@@ -79,6 +79,21 @@ yum module install php:remi-7.4
 yum update -y
 ```
 
+epelリポジトリの追加
+```
+yum -y install epel-release
+```
+
+remiリポジトリの追加
+```
+yum -y install http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
+```
+
+PHPのインストール
+```
+yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php81 php-fpm php-mysql php-mbstring php-pear php-gd
+```
+
 ```
 yum install -y php php-gd php-mbstring php-intl php-pecl-apcu php-mysqlnd php-opcache php-json php-zip
 ```
