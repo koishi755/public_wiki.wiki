@@ -43,11 +43,26 @@ systemctl start httpd.service
 
 
 ```
+yum install https://rpms.remirepo.net/enterprise/remi-release-8.rpm
 ```
 
 
 ```
+yum install yum-utils
 ```
 
 ```
+yum module reset php
 ```
+
+```
+
+```
+
+
+```
+
+```
+dnf module reset php
+dnf module install php:remi-7.4
+dnf update
