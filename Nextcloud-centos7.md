@@ -13,6 +13,14 @@ yum install -y httpd
 ```
 
 ```
+firewall-cmd --zone=public --add-service=http --permanent
+```
+
+```
+firewall-cmd --reload
+```
+
+```
 vim /etc/httpd/conf.d/nextcloud.conf
 ```
 
