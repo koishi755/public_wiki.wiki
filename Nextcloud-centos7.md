@@ -106,8 +106,9 @@ mysql_secure_installation
 mysql -u root -p
 ```
 
+
 ```
-vim /etc/mysql/my.cnf
+vim /etc/my.cnf.d/server.cnf
 ```
 
 ```
