@@ -56,13 +56,10 @@ yum module reset php
 ```
 
 ```
-
+yum module install php:remi-7.4
 ```
 
 
 ```
-
+yum update -y
 ```
-dnf module reset php
-dnf module install php:remi-7.4
-dnf update
