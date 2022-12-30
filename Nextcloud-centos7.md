@@ -57,24 +57,12 @@ systemctl start httpd.service
 
 
 
-```
-yum install https://rpms.remirepo.net/enterprise/remi-release-8.rpm
-```
 
 
 ```
 yum install yum-utils
 ```
 
-```
-yum module reset php
-```
-
-```
-yum -y install libtcl8.5.so
-```
-yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php74 php-fpm php74 php-gd php-mbstring php-intl php-pecl-apcu php-mysqlnd php-opcache php-json php-zip
-yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php74 php74
 
 
 ```
@@ -93,7 +81,7 @@ yum -y install http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
 
 PHPのインストール
 ```
-yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php74 php-fpm php74 php-gd php-mbstring php-intl php-pecl-apcu php-mysqlnd php-opcache php-json php-zip
+yum -y install --disablerepo=* --enablerepo=epel,remi,remi-safe,remi-php74 php-fpm php-gd php-mbstring php-intl php-pecl-apcu php-mysqlnd php-opcache php-json php-zip
 ```
 
 
