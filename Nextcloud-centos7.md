@@ -63,3 +63,54 @@ yum module install php:remi-7.4
 ```
 yum update -y
 ```
+
+```
+yum install -y php php-gd php-mbstring php-intl php-pecl-apcu php-mysqlnd php-opcache php-json php-zip
+```
+
+```
+yum install -y mariadb mariadb-server
+```
+
+```
+systemctl enable mariadb.service
+```
+
+```
+systemctl start mariadb.service
+```
+
+```
+mysql_secure_installation
+```
+
+
+```
+
+```
+
+
+```
+
+```
+
+
+```
+
+```
+
+
+```
+
+```
+
+
+```
+
+```
+
+
+```
+
+```
+
