@@ -29,3 +29,25 @@ vim /etc/httpd/conf.d/nextcloud.conf
   </Directory>
 </VirtualHost>
 ```
+
+
+```
+systemctl enable httpd.service
+```
+
+```
+systemctl start httpd.service
+```
+
+
+
+
+```
+```
+
+
+```
+```
+
+```
+```
