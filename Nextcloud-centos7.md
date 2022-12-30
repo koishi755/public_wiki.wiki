@@ -9,6 +9,10 @@ yum update -y
 ```
 
 ```
+yum install -y httpd
+```
+
+```
 vim /etc/httpd/conf.d/nextcloud.conf
 ```
 
