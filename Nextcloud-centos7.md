@@ -106,6 +106,12 @@ mysql_secure_installation
 mysql -u root -p
 ```
 
+```
+CREATE USER 'nextcloud'@'%' IDENTIFIED BY 'raul755';
+CREATE DATABASE IF NOT EXISTS nextcloud CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+GRANT ALL PRIVILEGES on nextcloud.* to 'nextcloud'@'%';
+FLUSH privileges;
+```
 
 ```
 vim /etc/my.cnf.d/server.cnf
