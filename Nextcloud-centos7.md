@@ -166,12 +166,7 @@ wget https://download.nextcloud.com/server/releases/nextcloud-25.0.2.zip
 
 
 ```
-[mysqld]
-...
-transaction_isolation = READ-COMMITTED
-binlog_format = ROW
-...
-
+cp -p /var/www/html/nextcloud/config/config.sample.php /var/www/html/nextcloud/config/config.php
 ```
 
 
