@@ -331,6 +331,30 @@ sqlcmd -S 192.168.10.60 -U sa -P P@ssw0rd -d TEST_DB -i get.sql -v param1=$objec
 
 [気になる](https://www.it-mure.jp.net/ja/sql-server/sql-server-2012%EF%BC%9A%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%8B%E3%82%89%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B/l958327940/)
 
+# Index 
+
+全てのIndexを取得
+
+```
+SELECT	S.name AS SchemaName,
+	O.name AS ObjectName,
+	I.name AS IndexName,
+	I.type_desc AS IndexTypeDesc,
+	I.is_primary_key AS IsPrimaryKey,
+	I.is_unique AS IsUnique,
+	I.is_disabled AS IsDisabled
+FROM	sys.indexes AS I
+	   INNER JOIN sys.objects AS O
+	      ON I.object_id = O.object_id
+	   INNER JOIN sys.schemas AS S
+	      ON O.schema_id = S.schema_id
+WHERE	I.index_id > 0
+	AND O.is_ms_shipped = 0
+ORDER BY S.name,
+	 O.name,
+	 I.name;
+```
+
 # バージョン６
 環境設定は以下から
 ![環境設定](https://github.com/koishi755/public_wiki/blob/main/%E7%94%BB%E5%83%8F/SQL2.png)
