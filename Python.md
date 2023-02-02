@@ -1,6 +1,6 @@
 文字列のトリミング
 
-```
+```.py
 test = '  abc  '
 test.strip()
 print(test)
