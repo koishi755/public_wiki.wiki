@@ -309,6 +309,10 @@ systemctl start mariadb.service
 mysql_secure_installation
 ```
 
+```
+mysql -u root -p
+```
+
 # MySQLの設定
 
 　Wordpress用のDBを作成
