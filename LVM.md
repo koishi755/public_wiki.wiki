@@ -506,3 +506,12 @@ tmpfs                   tmpfs      370M   12K  370M    1% /run/user/42
 tmpfs                   tmpfs      370M     0  370M    0% /run/user/1000
 /dev/mapper/testvg-lv01 xfs        697M   26M  672M    4% /lv01_mount
 </pre>
+
+
+
+
+pvscan
+vgscan
+lvscan
+
+lvchange -ay <lvscanで見つけたLVM>
