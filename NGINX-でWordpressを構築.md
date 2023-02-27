@@ -293,6 +293,21 @@ http://172.16.0.16/wp-admin
 ![01_wp](https://github.com/koishi755/public_wiki/blob/main/wordpress/01_wp.png)
 
 
+# MariaDBのインストール
+
+```
+yum install php php-fpm php-mysql
+```
+
+```
+systemctl start mariadb.service
+```
+
+
+
+```
+mysql_secure_installation
+```
 
 # MySQLの設定
 
