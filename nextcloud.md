@@ -24,3 +24,27 @@ nextcloud.enable-https self-signed
 ```
 ufw allow 80,443/tcp
 ```
+
+```
+apt install lvm2
+```
+
+```
+pvscan 
+```
+
+```
+vgscan 
+```
+
+
+```
+lvscan
+```
+
+```
+lvchange -ay /dev/nextcloud_data/nextcloud_lv
+```
+
+
+
