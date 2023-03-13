@@ -46,5 +46,8 @@ lvscan
 lvchange -ay /dev/nextcloud_data/nextcloud_lv
 ```
 
+```
+mount /dev/nextcloud_data/nextcloud_lv /var/snap/nextcloud/common/nextcloud/data
+```
 
 
