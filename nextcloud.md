@@ -18,3 +18,9 @@ nextcloud.occ config:system:get trusted_domains
 
 
 ```
+nextcloud.enable-https self-signed
+```
+
+```
+ufw allow 80,443/tcp
+```
